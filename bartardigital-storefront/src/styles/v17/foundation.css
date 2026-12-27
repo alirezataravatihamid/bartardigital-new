@@ -1,0 +1,80 @@
+/* Shared V17 primitives. Component-specific rules stay in their own files. */
+
+:root {
+  --pro-focus: 0 0 0 3px rgba(39, 104, 173, .18);
+  --pro-layer-base: 0;
+  --pro-layer-header: 100;
+  --pro-layer-sticky: 120;
+  --pro-layer-bottom-nav: 190;
+  --pro-layer-popover: 300;
+  --pro-layer-modal: 500;
+  --pro-layer-drawer: 600;
+  --pro-layer-toast: 700;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+button, a, input, select, textarea, summary { -webkit-tap-highlight-color: transparent; }
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 0;
+  box-shadow: var(--pro-focus);
+}
+
+button:disabled { cursor: not-allowed; }
+
+input::placeholder,
+textarea::placeholder { color: #98a2b3; opacity: 1; }
+
+img { max-width: 100%; }
+
+.btModalLayer,
+.modalOverlay,
+.dialogOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--pro-layer-modal);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(16, 24, 40, .52);
+  overscroll-behavior: contain;
+}
+
+.btModal,
+.modal,
+.dialog {
+  width: min(100%, 560px);
+  max-height: min(760px, calc(100dvh - 40px));
+  overflow: auto;
+  border: 1px solid var(--pro-border);
+  border-radius: var(--pro-radius-lg);
+  background: var(--pro-surface);
+  box-shadow: 0 24px 70px rgba(23, 34, 53, .2);
+}
+
+.btMobileMenuLayer,
+.mobileMenuLayer,
+.drawerOverlay { z-index: var(--pro-layer-drawer) !important; }
+
+.btMobileMenu,
+.mobileDrawer,
+.drawer {
+  max-width: min(390px, calc(100vw - 24px));
+  max-height: 100dvh;
+  overflow: auto;
+  background: var(--pro-surface);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}

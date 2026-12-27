@@ -1,0 +1,69 @@
+/* V14 product comparison */
+.comparePageV10 { padding-top: 16px !important; padding-bottom: 96px !important; }
+.compareExperienceV10 { display: grid !important; gap: 14px !important; }
+.compareToolbarV10 {
+  display: grid !important;
+  gap: 12px !important;
+  align-items: end !important;
+  padding: 16px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.compareToolbarV10 small { color: var(--bt-orange-strong) !important; font-size: 12.5px !important; font-weight: 800 !important; letter-spacing: 0 !important; }
+.compareToolbarV10 h1 { margin: 2px 0 4px !important; color: var(--bt-text) !important; font-size: 21px !important; line-height: 1.5 !important; }
+.compareToolbarV10 p { margin: 0 !important; color: var(--bt-muted) !important; font-size: 13px !important; line-height: 1.8 !important; }
+.compareToolbarV10 > div:last-child { display: flex !important; flex-wrap: wrap !important; gap: 8px !important; }
+.compareToolbarV10 label,
+.compareToolbarV10 a {
+  min-height: 42px !important;
+  padding: 8px 12px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: var(--bt-body) !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+}
+.compareHeroGridV10,
+.compareMatrixV10 {
+  overflow: auto !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+  scrollbar-width: thin !important;
+}
+.compareHeroGridV10 {
+  position: static !important;
+  display: grid !important;
+  grid-template-columns: 148px repeat(var(--compare-count),minmax(220px,1fr)) !important;
+}
+.compareLabelCell { min-width: 148px !important; padding: 16px !important; border-left: 1px solid var(--bt-line) !important; background: #f8fafc !important; }
+.compareLabelCell span { color: var(--bt-text) !important; font-size: 14px !important; font-weight: 850 !important; }
+.compareLabelCell small { color: var(--bt-muted) !important; font-size: 12.5px !important; }
+.compareHeroCardV10 { min-width: 220px !important; padding: 16px !important; border-left: 1px solid #edf0f3 !important; }
+.compareHeroCardV10 > button { width: 36px !important; height: 36px !important; }
+.compareHeroCardV10 img { width: 148px !important; height: 148px !important; object-fit: contain !important; }
+.compareHeroCardV10 > a > span { color: var(--bt-blue) !important; font-size: 12.5px !important; font-weight: 750 !important; }
+.compareHeroCardV10 h2 { min-height: 48px !important; margin: 7px 0 !important; color: var(--bt-text) !important; font-size: 13.5px !important; line-height: 1.8 !important; }
+.compareHeroStats { display: flex !important; flex-wrap: wrap !important; justify-content: center !important; gap: 6px 10px !important; }
+.compareHeroStats > * { font-size: 12.5px !important; }
+.compareHeroStats b { font-size: 15px !important; }
+.compareGroupTitleV10 { padding: 13px 15px !important; background: #f4f7fa !important; color: var(--bt-text) !important; font-size: 13.5px !important; font-weight: 850 !important; }
+.compareDataRowV10 { display: grid !important; grid-template-columns: 148px repeat(var(--compare-count),220px) !important; min-width: max-content !important; }
+.compareDataRowV10 > b,
+.compareDataRowV10 > span { min-width: 0 !important; min-height: 52px !important; padding: 13px 14px !important; border-top: 1px solid #edf0f3 !important; border-left: 1px solid #edf0f3 !important; font-size: 13px !important; line-height: 1.75 !important; }
+.compareDataRowV10 > b { position: sticky !important; right: 0 !important; z-index: 2 !important; background: #fbfcfd !important; color: var(--bt-body) !important; }
+.compareDataRowV10 em { display: inline-flex !important; padding: 3px 7px !important; margin-right: 5px !important; border-radius: 999px !important; background: var(--bt-orange-soft) !important; color: var(--bt-orange-strong) !important; font-size: 12.5px !important; font-style: normal !important; }
+.compareDataRowV10.different > span { background: #fffdf8 !important; }
+.compareEmptyV10 { padding: 44px 18px !important; text-align: center !important; }
+@media (min-width:900px) {
+  .compareToolbarV10 { grid-template-columns: minmax(0,1fr) auto !important; padding: 18px !important; }
+  .compareToolbarV10 h1 { font-size: 24px !important; }
+  .compareHeroGridV10 { grid-template-columns: 190px repeat(var(--compare-count),minmax(240px,1fr)) !important; position: sticky !important; top: 136px !important; z-index: 8 !important; }
+  .compareLabelCell { min-width: 190px !important; }
+  .compareHeroCardV10 { min-width: 240px !important; }
+  .compareDataRowV10 { grid-template-columns: 190px repeat(var(--compare-count),minmax(240px,1fr)) !important; }
+}

@@ -1,0 +1,928 @@
+openapi: 3.1.0
+info:
+  title: BartarDigital API
+  version: 1.0.0
+  description: Contract-first API for commerce, marketplace, CMS, SEO, notifications and app version control.
+servers:
+- url: http://127.0.0.1:8000/api/v1
+security:
+- bearerAuth: []
+tags:
+- name: Auth
+- name: Catalog
+- name: Blog
+- name: CMS Admin
+- name: SEO
+- name: Notification
+paths:
+  /admin/app-versions:
+    get:
+      tags:
+      - Notification
+      operationId: listAppVersions
+      responses:
+        '200':
+          description: Application version policies
+  /admin/contents:
+    get:
+      tags:
+      - CMS Admin
+      operationId: listAdminContents
+      responses:
+        '200':
+          description: Paginated contents
+    post:
+      tags:
+      - CMS Admin
+      operationId: createContent
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ContentInput'
+      responses:
+        '201':
+          description: Content created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    $ref: '#/components/schemas/Content'
+  /admin/contents/{content}:
+    get:
+      tags:
+      - CMS Admin
+      operationId: getAdminContent
+      parameters:
+      - $ref: '#/components/parameters/ContentId'
+      responses:
+        '200':
+          description: Content detail
+    put:
+      tags:
+      - CMS Admin
+      operationId: updateContent
+      parameters:
+      - $ref: '#/components/parameters/ContentId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              allOf:
+              - $ref: '#/components/schemas/ContentInput'
+              - type: object
+                required:
+                - lock_version
+                properties:
+                  lock_version:
+                    type: integer
+                    minimum: 1
+      responses:
+        '200':
+          description: Content updated
+        '422':
+          $ref: '#/components/responses/ValidationError'
+    delete:
+      tags:
+      - CMS Admin
+      operationId: trashContent
+      parameters:
+      - $ref: '#/components/parameters/ContentId'
+      responses:
+        '204':
+          description: Moved to trash
+  /admin/contents/{content}/autosave:
+    get:
+      tags:
+      - CMS Admin
+      operationId: getAutosave
+      parameters:
+      - $ref: '#/components/parameters/ContentId'
+      responses:
+        '200':
+          description: Current user's autosave
+    put:
+      tags:
+      - CMS Admin
+      operationId: saveAutosave
+      parameters:
+      - $ref: '#/components/parameters/ContentId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - snapshot
+              properties:
+                snapshot:
+                  type: object
+                  additionalProperties: true
+      responses:
+        '200':
+          description: Autosave stored
+  /admin/contents/{content}/transitions/{transition}:
+    post:
+      tags:
+      - CMS Admin
+      operationId: transitionContent
+      parameters:
+      - $ref: '#/components/parameters/ContentId'
+      - name: transition
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: Content transitioned
+  /admin/custom-fields:
+    get:
+      tags:
+      - CMS Admin
+      operationId: listCustomFieldGroups
+      responses:
+        '200':
+          description: Custom field groups
+  /admin/custom-fields/groups:
+    post:
+      tags:
+      - CMS Admin
+      operationId: createCustomFieldGroup
+      responses:
+        '201':
+          description: Field group created
+  /admin/menus:
+    get:
+      tags:
+      - CMS Admin
+      operationId: listMenus
+      responses:
+        '200':
+          description: Menus
+    post:
+      tags:
+      - CMS Admin
+      operationId: createMenu
+      responses:
+        '201':
+          description: Menu created
+  /admin/newsletter/subscribers:
+    get:
+      tags:
+      - CMS Admin
+      operationId: listNewsletterSubscribers
+      responses:
+        '200':
+          description: Subscribers
+  /admin/notification-campaigns:
+    get:
+      tags:
+      - Notification
+      operationId: listNotificationCampaigns
+      responses:
+        '200':
+          description: Notification campaigns
+    post:
+      tags:
+      - Notification
+      operationId: createNotificationCampaign
+      responses:
+        '201':
+          description: Campaign created
+  /admin/seo/analyze:
+    post:
+      tags:
+      - SEO
+      operationId: analyzeSeo
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - content
+              - seo
+              properties:
+                content:
+                  type: object
+                  additionalProperties: true
+                seo:
+                  type: object
+                  additionalProperties: true
+      responses:
+        '200':
+          description: SEO and readability analysis
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    $ref: '#/components/schemas/SeoAnalysis'
+  /admin/templates:
+    get:
+      tags:
+      - CMS Admin
+      operationId: listContentTemplates
+      responses:
+        '200':
+          description: Content templates
+    post:
+      tags:
+      - CMS Admin
+      operationId: createContentTemplate
+      responses:
+        '201':
+          description: Template created
+  /admin/workflows:
+    get:
+      tags:
+      - CMS Admin
+      operationId: listWorkflows
+      responses:
+        '200':
+          description: Editorial workflows
+    post:
+      tags:
+      - CMS Admin
+      operationId: createWorkflow
+      responses:
+        '201':
+          description: Workflow created
+  /auth/login:
+    post:
+      tags:
+      - Auth
+      security: []
+      operationId: login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - identifier
+              - password
+              - device_name
+              properties:
+                identifier:
+                  type: string
+                  description: Email address or mobile number
+                password:
+                  type: string
+                  format: password
+                device_name:
+                  type: string
+      responses:
+        '200':
+          description: Token issued
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LoginResponse'
+        '422':
+          $ref: '#/components/responses/ValidationError'
+  /auth/otp/request:
+    post:
+      tags:
+      - Auth
+      security: []
+      operationId: requestOtp
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - identifier
+              properties:
+                identifier:
+                  type: string
+      responses:
+        '200':
+          description: OTP request accepted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  debug_code:
+                    type: string
+                    nullable: true
+  /auth/otp/verify:
+    post:
+      tags:
+      - Auth
+      security: []
+      operationId: verifyOtp
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - identifier
+              - code
+              - device_name
+              properties:
+                identifier:
+                  type: string
+                code:
+                  type: string
+                  pattern: ^[0-9]{6}$
+                device_name:
+                  type: string
+      responses:
+        '200':
+          description: Token issued after OTP verification
+  /admin/products:
+    get:
+      tags:
+      - Catalog
+      operationId: listAdminProducts
+      responses:
+        '200':
+          description: Paginated admin product collection
+  /admin/products/bulk-update:
+    post:
+      tags:
+      - Catalog
+      operationId: bulkUpdateProducts
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - ids
+              - changes
+              properties:
+                ids:
+                  type: array
+                  maxItems: 100000
+                  items:
+                    type: string
+                changes:
+                  type: object
+                  additionalProperties: true
+      responses:
+        '200':
+          description: Number of updated products
+  /admin/products/export:
+    get:
+      tags:
+      - Catalog
+      operationId: exportProducts
+      responses:
+        '200':
+          description: UTF-8 CSV stream compatible with Excel and large exports
+  /auth/me:
+    get:
+      tags:
+      - Auth
+      operationId: currentUser
+      responses:
+        '200':
+          description: User profile
+  /blog/posts:
+    get:
+      tags:
+      - Blog
+      security: []
+      operationId: listBlogPosts
+      parameters:
+      - name: q
+        in: query
+        schema:
+          type: string
+      - name: category
+        in: query
+        schema:
+          type: string
+      - name: tag
+        in: query
+        schema:
+          type: string
+      responses:
+        '200':
+          description: Blog collection
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ContentCollection'
+  /blog/{content}/comments:
+    post:
+      tags:
+      - Blog
+      security: []
+      operationId: submitComment
+      parameters:
+      - name: content
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^[0-9A-HJKMNP-TV-Z]{26}$
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - body
+              properties:
+                parent_id:
+                  type:
+                  - string
+                  - 'null'
+                author_name:
+                  type:
+                  - string
+                  - 'null'
+                author_email:
+                  type:
+                  - string
+                  - 'null'
+                  format: email
+                author_url:
+                  type:
+                  - string
+                  - 'null'
+                  format: uri
+                body:
+                  type: string
+                  maxLength: 10000
+      responses:
+        '201':
+          description: Pending comment created
+  /blog/{slug}:
+    get:
+      tags:
+      - Blog
+      security: []
+      operationId: getContentBySlug
+      parameters:
+      - name: slug
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: Published content
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    $ref: '#/components/schemas/Content'
+  /devices:
+    post:
+      tags:
+      - Notification
+      operationId: registerDevice
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - platform
+              - app_name
+              - token
+              properties:
+                platform:
+                  type: string
+                  enum:
+                  - web
+                  - android
+                  - ios
+                app_name:
+                  type: string
+                  enum:
+                  - storefront
+                  - admin
+                  - seller
+                token:
+                  type: string
+                device_name:
+                  type:
+                  - string
+                  - 'null'
+      responses:
+        '201':
+          description: Registered
+  /health:
+    get:
+      security: []
+      operationId: health
+      responses:
+        '200':
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+  /menus/{location}:
+    get:
+      tags:
+      - Blog
+      security: []
+      operationId: getPublicMenu
+      parameters:
+      - name: location
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: Public navigation menu
+  /newsletter/subscribe:
+    post:
+      tags:
+      - Blog
+      security: []
+      operationId: subscribeNewsletter
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - email
+              properties:
+                email:
+                  type: string
+                  format: email
+                name:
+                  type:
+                  - string
+                  - 'null'
+                preferences:
+                  type:
+                  - object
+                  - 'null'
+                  additionalProperties: true
+      responses:
+        '202':
+          description: Subscription confirmation requested
+  /notifications:
+    get:
+      tags:
+      - Notification
+      operationId: listNotifications
+      responses:
+        '200':
+          description: Notifications
+  /notifications/unread-count:
+    get:
+      tags:
+      - Notification
+      operationId: unreadNotificationCount
+      responses:
+        '200':
+          description: Unread count
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  count:
+                    type: integer
+  /products:
+    get:
+      tags:
+      - Catalog
+      security: []
+      operationId: listProducts
+      parameters:
+      - name: q
+        in: query
+        schema:
+          type: string
+      - name: category
+        in: query
+        schema:
+          type: string
+      - name: brand
+        in: query
+        schema:
+          type: string
+      - name: per_page
+        in: query
+        schema:
+          type: integer
+          maximum: 48
+          default: 20
+      responses:
+        '200':
+          description: Product collection
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProductCollection'
+  /products/{slug}:
+    get:
+      tags:
+      - Catalog
+      security: []
+      operationId: getProduct
+      parameters:
+      - name: slug
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: Product
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    $ref: '#/components/schemas/Product'
+        '404':
+          $ref: '#/components/responses/NotFound'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: Sanctum
+  parameters:
+    ContentId:
+      name: content
+      in: path
+      required: true
+      schema:
+        type: string
+        pattern: ^[0-9A-HJKMNP-TV-Z]{26}$
+  responses:
+    ValidationError:
+      description: Validation failed
+    NotFound:
+      description: Resource not found
+  schemas:
+    Health:
+      type: object
+      required:
+      - status
+      - service
+      - version
+      properties:
+        status:
+          type: string
+          const: ok
+        service:
+          type: string
+        version:
+          type: string
+    LoginResponse:
+      type: object
+      required:
+      - token
+      - user
+      properties:
+        token:
+          type: string
+        user:
+          type: object
+          required:
+          - id
+          - name
+          - email
+          properties:
+            id:
+              type: string
+            name:
+              type: string
+            email:
+              type: string
+              format: email
+    Product:
+      type: object
+      required:
+      - id
+      - name
+      - slug
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        slug:
+          type: string
+        sku:
+          type:
+          - string
+          - 'null'
+        short_description:
+          type:
+          - string
+          - 'null'
+        specifications:
+          type:
+          - object
+          - 'null'
+          additionalProperties: true
+        variants:
+          type: array
+          items:
+            type: object
+            additionalProperties: true
+    ProductCollection:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: '#/components/schemas/Product'
+        meta:
+          $ref: '#/components/schemas/PaginationMeta'
+    Content:
+      type: object
+      required:
+      - id
+      - title
+      - slug
+      - status
+      - visibility
+      - lock_version
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        slug:
+          type: string
+        excerpt:
+          type:
+          - string
+          - 'null'
+        content:
+          type:
+          - string
+          - 'null'
+        blocks:
+          type:
+          - array
+          - 'null'
+          items:
+            type: object
+            additionalProperties: true
+        status:
+          type: string
+          enum:
+          - draft
+          - pending_review
+          - published
+          - scheduled
+          - private
+          - trash
+        visibility:
+          type: string
+          enum:
+          - public
+          - private
+          - password
+          - members
+        lock_version:
+          type: integer
+        seo:
+          type:
+          - object
+          - 'null'
+          additionalProperties: true
+    ContentCollection:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: '#/components/schemas/Content'
+        meta:
+          $ref: '#/components/schemas/PaginationMeta'
+    ContentInput:
+      type: object
+      required:
+      - content_type_id
+      - title
+      - slug
+      - status
+      properties:
+        content_type_id:
+          type: string
+        title:
+          type: string
+          maxLength: 300
+        slug:
+          type: string
+          maxLength: 320
+        excerpt:
+          type:
+          - string
+          - 'null'
+        content:
+          type:
+          - string
+          - 'null'
+        blocks:
+          type:
+          - array
+          - 'null'
+          items:
+            type: object
+            additionalProperties: true
+        status:
+          type: string
+          enum:
+          - draft
+          - pending_review
+          - published
+          - scheduled
+          - private
+          - trash
+        visibility:
+          type: string
+          enum:
+          - public
+          - private
+          - password
+          - members
+          default: public
+        comment_status:
+          type: string
+          enum:
+          - open
+          - closed
+          - registered
+        scheduled_for:
+          type:
+          - string
+          - 'null'
+          format: date-time
+        term_taxonomy_ids:
+          type: array
+          items:
+            type: string
+        seo:
+          type: object
+          additionalProperties: true
+    SeoAnalysis:
+      type: object
+      required:
+      - seo_score
+      - readability_score
+      - checks
+      - statistics
+      - analyzer_version
+      properties:
+        seo_score:
+          type: integer
+          minimum: 0
+          maximum: 100
+        readability_score:
+          type: integer
+          minimum: 0
+          maximum: 100
+        checks:
+          type: array
+          items:
+            type: object
+            additionalProperties: true
+        statistics:
+          type: object
+          additionalProperties: true
+        analyzer_version:
+          type: string
+    PaginationMeta:
+      type: object
+      properties:
+        current_page:
+          type: integer
+        last_page:
+          type: integer
+        per_page:
+          type: integer
+        total:
+          type: integer

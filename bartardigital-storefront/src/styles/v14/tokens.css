@@ -1,0 +1,71 @@
+/* Bartar Digital Storefront UI v14 — production design tokens */
+:root {
+  --bt-blue: #3975bb;
+  --bt-blue-strong: #225b9a;
+  --bt-blue-soft: #eef5fc;
+  --bt-orange: #f58220;
+  --bt-orange-strong: #d96a11;
+  --bt-orange-soft: #fff4e9;
+  --bt-red: #d43e50;
+  --bt-green: #147a54;
+  --bt-text: #1d2732;
+  --bt-body: #3d4752;
+  --bt-muted: #687482;
+  --bt-subtle: #98a2ad;
+  --bt-line: #e3e7ec;
+  --bt-line-strong: #cfd6de;
+  --bt-soft: #f5f7f9;
+  --bt-surface: #fff;
+  --bt-radius-xs: 8px;
+  --bt-radius-sm: 10px;
+  --bt-radius: 14px;
+  --bt-radius-lg: 18px;
+  --bt-shadow-sm: 0 1px 2px rgba(16,24,40,.035), 0 3px 10px rgba(16,24,40,.035);
+  --bt-shadow-md: 0 16px 40px rgba(16,24,40,.10);
+  --bt-shadow-focus: 0 0 0 3px rgba(57,117,187,.12);
+  --bt-container: 1320px;
+  --bt-control-height: 44px;
+  --bt-font-xs: 12.5px;
+  --bt-font-sm: 13px;
+  --bt-font: 14px;
+  --bt-font-md: 15px;
+  --bt-font-lg: 18px;
+}
+* { box-sizing: border-box; }
+html { background: var(--bt-soft) !important; scroll-behavior: smooth; }
+body,
+button,
+input,
+textarea,
+select { font-family: "Segoe UI", Tahoma, Arial, sans-serif !important; }
+body {
+  margin: 0 !important;
+  background: var(--bt-soft) !important;
+  color: var(--bt-text) !important;
+  font-size: var(--bt-font) !important;
+  line-height: 1.75 !important;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .62; }
+button,a,input,select,textarea { -webkit-tap-highlight-color: transparent; transition: border-color .16s ease, background-color .16s ease, color .16s ease, box-shadow .16s ease, opacity .16s ease, transform .16s ease !important; }
+:where(button,a,input,textarea,select,[tabindex]):focus-visible { outline: 2px solid var(--bt-blue) !important; outline-offset: 2px !important; }
+input:focus,textarea:focus,select:focus { outline: none !important; border-color: #8eadd0 !important; box-shadow: var(--bt-shadow-focus) !important; }
+.container { width: min(var(--bt-container), calc(100% - 24px)) !important; margin-inline: auto !important; }
+main { min-height: 60vh !important; }
+::selection { color:#fff; background:var(--bt-blue); }
+@media (min-width: 700px) { .container { width: min(var(--bt-container), calc(100% - 36px)) !important; } }
+@media (min-width: 1320px) { .container { width: min(var(--bt-container), calc(100% - 48px)) !important; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+
+/* Compatibility aliases for legacy storefront modules that remain functional in V14. */
+:root {
+  --text: var(--bt-text);
+  --border: var(--bt-line);
+  --danger: var(--bt-red);
+  --success: var(--bt-green);
+}

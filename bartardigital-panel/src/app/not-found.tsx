@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <div className="panelErrorState"><svg width="120" height="90" viewBox="0 0 120 90" aria-hidden="true"><path d="M18 67c13-31 28-47 45-47 12 0 22 7 29 19 8-10 15-15 25-17"/><circle cx="48" cy="39" r="8"/><path d="M44 64c12-9 25-9 37 0"/></svg><small>404</small><h1>این بخش پیدا نشد</h1><p>آدرس ممکن است تغییر کرده باشد یا دسترسی این بخش از پنل جابه‌جا شده باشد.</p><Link className="primary" href="/">بازگشت به داشبورد</Link></div>}

@@ -1,0 +1,133 @@
+/* Commerce */
+.proCartPage,
+.proCheckoutPage,
+.cartPage,
+.checkoutPage { padding-top: 13px !important; padding-bottom: 84px !important; }
+.commercePageHead { align-items: flex-start !important; flex-direction: column !important; gap: 10px !important; }
+.commercePageHead h1 { font-size: 20px !important; }
+.checkoutStepsMini { width: 100% !important; overflow-x: auto !important; scrollbar-width: none !important; }
+.checkoutStepsMini::-webkit-scrollbar { display: none !important; }
+.checkoutStepsMini span { flex: 0 0 auto !important; min-height: 34px !important; font-size: 12.75px !important; }
+.cartLayout,
+.checkoutLayout { display: grid !important; grid-template-columns: 1fr !important; gap: 13px !important; }
+.cartItems,
+.proCartItems { gap: 9px !important; }
+.cartItem,
+.proCartItem {
+  display: grid !important;
+  grid-template-columns: 92px minmax(0,1fr) !important;
+  gap: 11px !important;
+  padding: 11px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 13px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.cartItemImage,
+.cartProductImage { width: 92px !important; height: 92px !important; border-radius: 10px !important; }
+.cartItem > *:last-child,
+.proCartItem > *:last-child { grid-column: 1 / -1 !important; }
+.cartSummary,
+.proCheckoutSummary,
+.checkoutSection,
+.checkoutForm {
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 13px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.cartSummary,
+.proCheckoutSummary { position: static !important; padding: 14px !important; }
+.summaryTotal strong { font-size: 18px !important; }
+.cartAssurance { grid-template-columns: 1fr !important; gap: 7px !important; }
+.cartAssurance article { padding: 11px !important; border-radius: 10px !important; }
+.checkoutSection { padding: 14px !important; }
+.checkoutSection > header { grid-template-columns: 34px minmax(0,1fr) !important; gap: 9px !important; padding-bottom: 11px !important; margin-bottom: 13px !important; }
+.checkoutSection > header > i { width: 34px !important; height: 34px !important; border-radius: 9px !important; }
+.checkoutSection > header h2 { font-size: 15px !important; }
+.checkoutSection > header p { display: none !important; }
+.checkoutGrid input,
+.checkoutGrid textarea,
+.checkoutGrid select,
+.filterForm input,
+.filterForm select,
+.commentForm input,
+.commentForm textarea {
+  min-height: 42px !important;
+  border: 1px solid #d1d7de !important;
+  border-radius: 9px !important;
+  background: #fff !important;
+  font-size: 13px !important;
+}
+.shippingChoices { grid-template-columns: 1fr !important; gap: 8px !important; }
+.shippingChoices label { padding: 11px !important; border-radius: 11px !important; }
+
+/* Account */
+.accountPageV6,
+.accountPage { padding-top: 13px !important; padding-bottom: 84px !important; }
+.accountV6Shell { display: grid !important; grid-template-columns: 1fr !important; gap: 10px !important; }
+.accountV6Sidebar {
+  position: static !important;
+  max-height: none !important;
+  overflow: hidden !important;
+  padding: 9px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 13px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.accountV6Identity {
+  grid-template-columns: 42px minmax(0,1fr) !important;
+  justify-items: start !important;
+  gap: 9px !important;
+  padding: 8px 5px 10px !important;
+  text-align: right !important;
+}
+.accountV6Avatar { width: 42px !important; height: 42px !important; font-size: 15px !important; }
+.accountV6Sidebar nav {
+  display: flex !important;
+  gap: 4px !important;
+  overflow-x: auto !important;
+  padding-top: 6px !important;
+  border-top: 1px solid #edf0f3 !important;
+  scrollbar-width: none !important;
+}
+.accountV6Sidebar nav::-webkit-scrollbar { display: none !important; }
+.accountV6Sidebar nav a { flex: 0 0 auto !important; min-height: 37px !important; padding: 7px 9px !important; border-radius: 9px !important; font-size: 12.75px !important; }
+.accountV6Sidebar nav a.active { background: var(--bt-blue-soft) !important; color: var(--bt-blue-strong) !important; box-shadow: none !important; }
+.accountLogout { display: none !important; }
+.accountV6Panel { padding: 13px !important; border-radius: 13px !important; box-shadow: var(--bt-shadow-sm) !important; }
+.accountPanelTitle { padding-bottom: 10px !important; margin-bottom: 11px !important; }
+.accountPanelTitle h2 { font-size: 15.5px !important; }
+.accountKpiGrid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 7px !important; }
+.accountKpiGrid > * { min-height: 78px !important; padding: 11px !important; border-radius: 11px !important; }
+.accountQuickGrid { grid-template-columns: 1fr !important; gap: 7px !important; }
+.accountQuickGrid > a { padding: 11px !important; border-radius: 11px !important; }
+.accountOrderV6,
+.returnOrderV6 { padding: 13px !important; border-radius: 13px !important; }
+.accountWalletBalance { padding: 16px !important; border-radius: 13px !important; }
+.addressComposerV6 { padding: 13px !important; border-radius: 13px !important; }
+
+
+/* V14 cart, checkout and account */
+.commercePageHead h1 { font-size:22px !important; }
+.checkoutStepsMini span { min-height:36px !important; font-size:12.5px !important; }
+.cartLayout,.checkoutLayout { gap:14px !important; }
+.cartItem,.proCartItem { grid-template-columns:104px minmax(0,1fr) !important; gap:13px !important; padding:13px !important; border-radius:14px !important; }
+.cartItemImage,.cartProductImage { width:104px !important; height:104px !important; border-radius:11px !important; }
+.cartSummary,.proCheckoutSummary,.checkoutSection,.checkoutForm { border-radius:14px !important; }
+.cartSummary,.proCheckoutSummary { padding:16px !important; }
+.summaryTotal strong { font-size:20px !important; }
+.checkoutSection { padding:16px !important; }
+.checkoutSection > header h2 { font-size:17px !important; }
+.checkoutGrid input,.checkoutGrid textarea,.checkoutGrid select,.filterForm input,.filterForm select,.commentForm input,.commentForm textarea { min-height:44px !important; font-size:13.5px !important; }
+.shippingChoices label { padding:13px !important; border-radius:12px !important; }
+.accountV6Panel { padding:16px !important; border-radius:14px !important; }
+.accountPanelTitle h2 { font-size:17px !important; }
+.accountV6Sidebar nav a { min-height:40px !important; padding:8px 10px !important; font-size:13px !important; }
+@media (min-width:980px){
+  .cartLayout,.checkoutLayout { gap:20px !important; }
+  .cartSummary,.proCheckoutSummary { position:sticky !important; top:142px !important; }
+  .accountV6Shell { gap:18px !important; }
+  .accountV6Sidebar { border-radius:14px !important; }
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.php diff=php
+*.blade.php diff=html
+*.css diff=css
+*.md diff=markdown
+
+/storage/** export-ignore
+/tests/** export-ignore
+/.github/** export-ignore

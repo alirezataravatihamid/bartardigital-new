@@ -1,0 +1,336 @@
+/* ---------- Utility + header ---------- */
+.btUtilityBar {
+  border-bottom: 1px solid rgba(231, 235, 240, .9) !important;
+  background: #fbfcfd !important;
+}
+
+.btUtilityInner {
+  min-height: 32px !important;
+  color: #7a8596 !important;
+  font-size: 11px !important;
+}
+
+.btUtilityInner > div {
+  gap: 20px !important;
+}
+
+.btUtilityInner span,
+.btUtilityInner > a {
+  gap: 5px !important;
+}
+
+.btUtilityInner svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+.btUtilityInner > a {
+  color: #b35e18 !important;
+}
+
+.btHeader {
+  z-index: var(--pro-layer-header) !important;
+  top: 0 !important;
+  border-bottom: 1px solid rgba(223, 229, 236, .95) !important;
+  background: rgba(255, 255, 255, .97) !important;
+  box-shadow: 0 8px 28px rgba(20, 36, 58, .045) !important;
+  backdrop-filter: blur(16px) saturate(145%);
+}
+
+.btHeaderMain {
+  min-height: 74px !important;
+  grid-template-columns: 208px minmax(340px, 680px) auto !important;
+  gap: 24px !important;
+  padding-block: 9px !important;
+  direction: rtl !important;
+}
+
+/* The header owns its grid width at every breakpoint. This prevents the
+   search field's desktop minimum from expanding the RTL page on phones. */
+.btHeaderMain,
+.btHeaderMain > .btLogo,
+.btHeaderMain > .predictiveSearch,
+.btHeaderMain > .btSearchWrap,
+.btHeaderMain > .btHeaderActions { min-width: 0 !important; }
+
+.btHeaderMain > * { min-width: 0 !important; }
+
+/* Mobile navigation has its own button/dialog contract (it is not a legacy
+   <details> menu). Keeping these styles here prevents the drawer from
+   depending on retired V14 selectors. */
+.btMobileMenu { display: none; }
+
+.btMobileMenuTrigger {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--pro-border);
+  border-radius: 11px;
+  background: #fff;
+  color: var(--pro-primary);
+}
+
+.btMobileMenuTrigger svg { width: 21px; height: 21px; }
+
+.btMobileMenuLayer {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(360px, calc(100vw - 28px));
+  z-index: var(--pro-layer-drawer);
+}
+
+.btMobileMenuBackdrop {
+  border: 0;
+  background: rgba(15, 23, 42, .44);
+}
+
+.btMobileDrawer {
+  min-width: 0;
+  height: 100dvh;
+  overflow-y: auto;
+  padding: 18px;
+  background: #fff;
+  box-shadow: -18px 0 52px rgba(23, 34, 53, .2);
+}
+
+.btMobileDrawerTop {
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--pro-border);
+}
+
+.btMobileDrawerTop .btLogoWide { display: none; }
+.btMobileDrawerTop .btLogoCompact { display: block; width: 125px; }
+
+.btMobileDrawerTop > button {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--pro-border);
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #58677b;
+}
+
+.btMobileDrawer nav { display: grid; padding-top: 12px; }
+.btMobileDrawer nav > a,
+.btMobileDrawer summary {
+  min-height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #edf0f4;
+  color: #405066;
+  font-size: 13px;
+}
+.btMobileDrawer nav > a.strong { color: var(--pro-primary); font-weight: 800; }
+.btMobileDrawer summary { cursor: pointer; list-style: none; }
+.btMobileDrawer summary::-webkit-details-marker { display: none; }
+.btMobileDrawer summary svg { width: 17px; color: #8591a1; }
+.btMobileDrawer details > div { display: grid; padding: 4px 12px 9px; background: #f8fafc; }
+.btMobileDrawer details > div a { padding: 9px 0; color: #68768a; font-size: 12px; }
+.btMobileDrawer hr { width: 100%; margin: 10px 0; border: 0; border-top: 1px solid var(--pro-border); }
+
+.btHeaderMain > .btLogo,
+.btHeaderMain > .logo { justify-self: start !important; }
+
+.btSearchWrap,
+.predictiveSearch { width: 100% !important; max-width: 680px !important; }
+
+.btLogoWide {
+  width: 205px !important;
+  max-height: 44px !important;
+}
+
+.btSearchWrap,
+.predictiveSearch {
+  border: 1px solid #e3e8ee !important;
+  border-radius: 13px !important;
+  background: #f4f6f8 !important;
+  transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease !important;
+}
+
+.btSearchWrap:focus-within,
+.predictiveSearch:focus-within {
+  border-color: #c8d6e5 !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 3px rgba(39, 104, 173, .075) !important;
+}
+
+.btSearch {
+  min-height: 46px !important;
+}
+
+.btSearch > button {
+  width: 46px !important;
+  min-width: 46px !important;
+  height: 46px !important;
+  color: #6e7a8d !important;
+}
+
+.btSearch input {
+  height: 46px !important;
+  padding-inline: 2px 10px !important;
+  color: var(--pro-ink) !important;
+  font-size: 13px !important;
+}
+
+.btSearch input::placeholder {
+  color: #969fad !important;
+}
+
+.btSearchPanel,
+.searchPanel {
+  top: 54px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: 0 24px 64px rgba(25, 39, 59, .15) !important;
+  overflow: hidden !important;
+}
+
+.btHeaderActions {
+  gap: 8px !important;
+}
+
+.btAccountButton,
+.btCartButton,
+.customerBell > button {
+  min-height: 44px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+  color: var(--pro-text) !important;
+  box-shadow: none !important;
+  transition: border-color .18s ease, background-color .18s ease !important;
+}
+
+.btAccountButton:hover,
+.btCartButton:hover,
+.customerBell > button:hover {
+  border-color: #d2dbe5 !important;
+  background: #fafbfd !important;
+}
+
+.btAccountButton {
+  padding: 0 12px !important;
+}
+
+.btAccountButton > span,
+.btCartButton > span {
+  line-height: 1.35 !important;
+}
+
+.btAccountButton small,
+.btCartButton small {
+  color: #8b95a5 !important;
+  font-size: 9px !important;
+}
+
+.btAccountButton b,
+.btCartButton b {
+  color: #334155 !important;
+  font-size: 11px !important;
+}
+
+.btCartButton {
+  padding: 0 12px !important;
+}
+
+.btCartButton > em {
+  background: var(--pro-accent) !important;
+}
+
+.btNav {
+  border-top: 1px solid #f2f4f7 !important;
+  background: #fff !important;
+}
+
+.btNavInner {
+  min-height: 43px !important;
+  gap: 18px !important;
+  color: #667085 !important;
+  font-size: 11px !important;
+}
+
+.btCategoryMenu > summary {
+  gap: 7px !important;
+  color: #27364a !important;
+  font-size: 12px !important;
+}
+
+.btCategoryMenu > summary svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+.btNavLinks {
+  gap: 20px !important;
+}
+
+.btNavLinks > a {
+  position: relative !important;
+  color: #657185 !important;
+  font-weight: 580 !important;
+}
+
+.btNavLinks > a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  left: 0;
+  bottom: -12px;
+  height: 2px;
+  border-radius: 4px;
+  background: var(--pro-primary);
+  transform: scaleX(0);
+  transition: transform .18s ease;
+}
+
+.btNavLinks > a:hover::after {
+  transform: scaleX(1);
+}
+
+.btNavLinks > a.hot {
+  color: #c94c1f !important;
+}
+
+.btLocation {
+  min-height: 34px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #657185 !important;
+}
+
+.btLocation small {
+  font-size: 9px !important;
+  color: #969fad !important;
+}
+
+.btLocation b {
+  font-size: 10px !important;
+}
+
+.btMegaMenu {
+  position: absolute !important;
+  z-index: var(--pro-layer-popover) !important;
+  top: 43px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 0 0 16px 16px !important;
+  background: #fff !important;
+  box-shadow: 0 24px 60px rgba(25, 39, 59, .15) !important;
+  width: min(980px, calc(100vw - 48px)) !important;
+  max-height: min(520px, calc(100dvh - 150px)) !important;
+  overflow: hidden auto !important;
+}
+
+.btMegaMenu > aside,
+.btMegaContent { min-height: 0 !important; }

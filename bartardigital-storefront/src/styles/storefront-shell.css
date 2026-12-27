@@ -1,0 +1,34 @@
+:root{
+  --bd-blue:#4377bf;
+  --bd-blue-strong:#2867ad;
+  --bd-orange:#f58220;
+  --bd-orange-strong:#df6c10;
+  --bd-green:#249c5f;
+  --bd-red:#df3c49;
+  --bd-text:#303943;
+  --bd-muted:#717d88;
+  --bd-line:#e7ebef;
+  --bd-soft:#f7f8fa;
+  --bd-surface:#fff;
+  --bd-radius:12px;
+  --bd-container:1240px;
+}
+html{background:var(--bd-soft)!important;scroll-behavior:smooth}
+body,button,input,textarea,select{font-family:Tahoma,"Segoe UI",Arial,sans-serif!important}
+body{margin:0!important;background:var(--bd-soft)!important;color:var(--bd-text)!important;font-size:13px!important;line-height:1.8!important}
+.container{width:min(var(--bd-container),calc(100% - 20px))!important;margin-inline:auto!important}
+.routeProgress{position:fixed!important;inset:0 0 auto!important;height:2px!important;z-index:9999!important;pointer-events:none!important;opacity:0!important;overflow:hidden!important}.routeProgress.active{opacity:1!important}.routeProgress i{display:block!important;width:36%!important;height:100%!important;background:linear-gradient(90deg,var(--bd-orange),var(--bd-blue))!important;animation:bdStoreRoute 1s ease-in-out infinite!important}@keyframes bdStoreRoute{0%{transform:translateX(280%)}100%{transform:translateX(-280%)}}
+.bdGlobalLoader{display:none!important}
+.btUtilityBar{display:none!important}
+.btHeader{position:sticky!important;top:0!important;z-index:80!important;background:#fff!important;border-bottom:1px solid var(--bd-line)!important;box-shadow:none!important}
+.btHeaderMain{min-height:62px!important;display:grid!important;grid-template-columns:38px minmax(0,1fr) auto!important;align-items:center!important;gap:8px!important;padding-block:8px!important}
+.btHeaderMain>.logo,.btHeaderMain .btLogo,.btHeaderMain>a:has(img){grid-column:2!important;justify-self:start!important}
+.btHeaderMain .logo img,.btHeaderMain .btLogo img{max-width:132px!important;max-height:38px!important}
+.btMobileMenu{display:block!important;grid-column:1!important;grid-row:1!important}.btMobileMenu>summary{width:38px!important;height:38px!important;display:grid!important;place-items:center!important;border:1px solid var(--bd-line)!important;border-radius:9px!important;background:#fff!important;list-style:none!important}.btMobileMenu>summary::-webkit-details-marker{display:none!important}
+.btMobileDrawer{position:fixed!important;inset:0 0 0 auto!important;width:min(86vw,340px)!important;overflow:auto!important;padding:18px!important;background:#fff!important;box-shadow:-20px 0 50px rgba(20,30,40,.18)!important}.btMobileDrawerTop{display:flex!important;align-items:center!important;justify-content:space-between!important;padding-bottom:14px!important;border-bottom:1px solid var(--bd-line)!important}.btMobileDrawer nav{display:grid!important;gap:2px!important;margin-top:10px!important}.btMobileDrawer nav a{padding:10px 6px!important;border-bottom:1px solid #f0f2f4!important;font-size:12px!important}
+.btHeaderMain>.predictiveSearch,.btHeaderMain .predictiveSearch,.btHeaderMain>.search,.btHeaderMain .search{grid-column:1/-1!important;grid-row:2!important;width:100%!important}
+.predictiveSearch,.search{height:42px!important;border:1px solid #dce2e8!important;border-radius:9px!important;background:#f7f8fa!important;box-shadow:none!important;overflow:hidden!important}.predictiveSearch input,.search input{font-size:12px!important;background:transparent!important}
+.btHeaderActions{grid-column:3!important;grid-row:1!important;display:flex!important;align-items:center!important;gap:4px!important}.btHeaderActions>*{flex:0 0 auto!important}.btCartButton,.customerAccountButton,.customerNotificationBell button{min-width:38px!important;height:38px!important;border:1px solid var(--bd-line)!important;border-radius:9px!important;background:#fff!important;color:#44515e!important;box-shadow:none!important;padding:0 9px!important}.btCartButton>span,.customerAccountButton>span{display:none!important}.btCartButton em{position:absolute!important;top:-5px!important;left:-4px!important}
+.btNav{display:none!important}
+main{min-height:55vh!important}
+.smartImage{display:block!important;position:relative!important;overflow:hidden!important}.smartImage img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important}.smartImageStage{position:absolute!important;inset:0!important;background:#fafbfc!important}.smartImageShimmer{display:none!important}

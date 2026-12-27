@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+vendor/
+*.zip
+*.log
+.env
+.env.local
+.env.production
+.env.testing
+tsconfig.tsbuildinfo
+bartardigital-api/storage/framework/cache/data/*
+bartardigital-api/storage/framework/sessions/*
+bartardigital-api/storage/framework/views/*
+bartardigital-api/storage/logs/*

@@ -1,0 +1,9 @@
+{
+  "name": "BartarDigital",
+  "release": "V16",
+  "date": "2026-09-09",
+  "base": "BartarDigital-V14-Production",
+  "source_only": true,
+  "fonts": "IRANYekanX user supplied",
+  "validation_report": "VALIDATION-REPORT-V16-FA.md"
+}

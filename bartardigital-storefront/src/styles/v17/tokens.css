@@ -1,0 +1,119 @@
+/*
+ * BartarDigital Storefront — Professional UI v17
+ * Final presentation layer. Keeps existing feature/component contracts intact
+ * while normalising spacing, density, typography and responsive behaviour.
+ */
+
+:root {
+  --bd-blue: #467ebe;
+  --bd-blue-strong: #315f98;
+  --bd-blue-dark: #315f98;
+  --bd-orange: #f58220;
+  --bd-orange-strong: #df6c10;
+  --bd-gold: #f58220;
+  --bd-gold-light: #ff9b45;
+  --bd-red: #f58220;
+  --bd-green: #467ebe;
+  --bt-blue: #467ebe;
+  --bt-blue-strong: #315f98;
+  --bt-blue-dark: #315f98;
+  --bt-blue-deep: #244b78;
+  --bt-orange: #f58220;
+  --bt-orange-strong: #df6c10;
+  --bt-red: #f58220;
+  --bt-green: #467ebe;
+  --bt-green-dark: #315f98;
+  --pro-primary: #467ebe;
+  --pro-primary-strong: #315f98;
+  --pro-primary-soft: #edf4fc;
+  --pro-accent: #f58220;
+  --pro-accent-soft: #fff4e8;
+  --pro-danger: #f58220;
+  --pro-success: #467ebe;
+  --pro-ink: #172235;
+  --pro-text: #3e4b5f;
+  --pro-muted: #758196;
+  --pro-border: #e5eaf0;
+  --pro-border-strong: #cbd9e8;
+  --pro-surface: #ffffff;
+  --pro-page: #f7f9fc;
+  --pro-soft: #edf4fc;
+  --pro-radius-sm: 10px;
+  --pro-radius: 14px;
+  --pro-radius-lg: 20px;
+  --pro-shadow-sm: 0 4px 18px rgba(23, 34, 53, 0.055);
+  --pro-shadow: 0 16px 42px rgba(23, 34, 53, 0.085);
+  --pro-container: 1328px;
+  --pro-space-1: 4px;
+  --pro-space-2: 8px;
+  --pro-space-3: 12px;
+  --pro-space-4: 16px;
+  --pro-space-5: 24px;
+  --pro-space-6: 32px;
+  --pro-control-height: 44px;
+}
+
+html body {
+  background: var(--pro-page) !important;
+  color: var(--pro-text) !important;
+  font-size: 14px !important;
+  line-height: 1.85 !important;
+}
+
+html h1,
+html h2,
+html h3 {
+  color: var(--pro-ink) !important;
+  letter-spacing: -.012em;
+}
+
+html h1 {
+  font-size: clamp(21px, 1.7vw, 27px) !important;
+}
+
+html h2 {
+  font-size: clamp(17px, 1.3vw, 21px) !important;
+}
+
+html h3 {
+  font-size: 14px !important;
+}
+
+button,
+.primary,
+.secondary,
+input,
+select,
+textarea {
+  min-height: var(--pro-control-height);
+}
+
+button,
+.primary,
+.secondary {
+  cursor: pointer;
+  transition: transform .18s ease, border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
+}
+
+.primary {
+  background: var(--pro-primary) !important;
+  box-shadow: 0 8px 20px rgba(39, 104, 173, .18) !important;
+}
+
+.primary:hover { background: var(--pro-primary-strong) !important; }
+
+.secondary { background: var(--pro-surface) !important; }
+
+.secondary:hover { border-color: #b9cbe0 !important; color: var(--pro-primary) !important; }
+
+.container {
+  width: min(var(--pro-container), calc(100% - 48px)) !important;
+}
+
+body > main {
+  min-height: 58vh;
+}
+
+.page {
+  padding-block: 24px 52px !important;
+}

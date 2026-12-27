@@ -1,0 +1,192 @@
+/* ---------- Product details ---------- */
+.proProductPage {
+  padding-top: 18px !important;
+}
+
+.productHeroV10 {
+  display: grid !important;
+  grid-template-columns: minmax(310px, .88fr) minmax(390px, 1.12fr) 330px !important;
+  gap: 20px !important;
+  padding: 22px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 18px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+/* Product detail has three first-class desktop regions: gallery, product
+   information, and purchase. The selector specificity is intentional so the
+   retired two-column compatibility rule cannot collapse the purchase area. */
+.proProductPage .productHeroV10 {
+  display: grid !important;
+  grid-template-columns: minmax(330px, 430px) minmax(0, 1fr) minmax(300px, 350px) !important;
+  gap: 24px !important;
+  align-items: start !important;
+  padding: 22px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: var(--pro-radius-lg) !important;
+  background: var(--pro-surface) !important;
+  box-shadow: none !important;
+}
+
+.proProductPage .productGalleryColumnV10,
+.proProductPage .productInfoColumnV10,
+.proProductPage .productBuyColumnV10 { min-width: 0 !important; }
+
+.proProductPage .productBuyColumnV10 { grid-column: auto !important; }
+
+.productHeroGallery,
+.productGalleryColumnV10,
+.productInfoColumnV10,
+.productBuyColumnV10 {
+  min-width: 0 !important;
+}
+
+.btReferenceProductLayout > * { min-width: 0; }
+
+.productInfoColumnV10 h1 {
+  margin: 10px 0 8px !important;
+  color: #202d3f !important;
+  font-size: clamp(18px, 1.5vw, 23px) !important;
+  line-height: 1.85 !important;
+}
+
+.productBrandLine {
+  min-height: 28px !important;
+}
+
+.productBrandLine a,
+.productBrandLine b {
+  font-size: 9px !important;
+}
+
+.productEngagementV10 {
+  gap: 14px !important;
+  margin-top: 7px !important;
+  padding-bottom: 12px !important;
+  border-bottom: 1px solid #eef1f4 !important;
+}
+
+.productEngagementV10 a {
+  color: #687589 !important;
+  font-size: 9px !important;
+}
+
+.productKeyFeaturesV10 {
+  margin-top: 14px !important;
+}
+
+.productKeyFeaturesV10 h2 {
+  font-size: 13px !important;
+}
+
+.productKeyFeaturesV10 ul {
+  gap: 7px !important;
+}
+
+.productKeyFeaturesV10 li {
+  color: #566579 !important;
+  font-size: 10px !important;
+}
+
+.productServiceCardsV10 {
+  gap: 8px !important;
+  margin-top: 14px !important;
+}
+
+.productServiceCardsV10 article {
+  min-height: 66px !important;
+  padding: 10px !important;
+  border: 1px solid #edf0f4 !important;
+  border-radius: 13px !important;
+  background: #fafbfd !important;
+}
+
+.productServiceCardsV10 b {
+  font-size: 9px !important;
+}
+
+.productServiceCardsV10 small {
+  font-size: 8px !important;
+}
+
+.productBuyColumnV10 {
+  align-self: stretch !important;
+}
+
+.productPurchase,
+.productPurchaseBox,
+.purchaseBox {
+  border: 1px solid #e3e8ee !important;
+  border-radius: 16px !important;
+  background: #f8fafc !important;
+  box-shadow: none !important;
+  padding: 18px !important;
+}
+
+.productBuyColumnV10 .primary,
+.productBuyColumnV10 button[type="submit"] {
+  min-height: 46px !important;
+  border-radius: 11px !important;
+}
+
+.productStickyTabs {
+  margin-top: 18px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+.productStickyTabs a {
+  min-height: 46px !important;
+  font-size: 10px !important;
+}
+
+.productContentSection {
+  margin-top: 14px !important;
+  padding: 22px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+.productContentSection p,
+.productContentSection li {
+  max-width: 78ch !important;
+  line-height: 2 !important;
+}
+
+.productContentSection > header h2 {
+  font-size: 15px !important;
+}
+
+.specTable > div {
+  border-bottom: 1px solid #edf0f4 !important;
+}
+
+.galleryNext {
+  transform: translateY(-50%) !important;
+}
+
+@media (max-width: 1200px) {
+  .proProductPage .productHeroV10 {
+    grid-template-columns: minmax(300px, 390px) minmax(0, 1fr) !important;
+  }
+
+  .proProductPage .productBuyColumnV10 {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+@media (max-width: 820px) {
+  .proProductPage .productHeroV10 {
+    display: block !important;
+    padding: 14px !important;
+    border-radius: 14px !important;
+  }
+
+  .proProductPage .productInfoColumnV10,
+  .proProductPage .productBuyColumnV10 { margin-top: 16px !important; }
+}

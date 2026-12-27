@@ -1,0 +1,77 @@
+/* V14 customer authentication */
+.dkAuthPage {
+  width: min(100%, 440px) !important;
+  margin: 0 auto !important;
+  padding: 30px 12px 96px !important;
+}
+.dkAuthBack {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 40px !important;
+  margin-bottom: 12px !important;
+  color: var(--bt-muted) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+.dkAuthCard {
+  overflow: hidden !important;
+  padding: 22px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 18px !important;
+  background: var(--bt-surface) !important;
+  box-shadow: 0 18px 50px rgba(16,24,40,.08) !important;
+}
+.dkAuthLogo { display: flex !important; justify-content: center !important; margin-bottom: 18px !important; }
+.dkAuthTabs {
+  display: grid !important;
+  grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  gap: 4px !important;
+  padding: 4px !important;
+  margin-bottom: 18px !important;
+  border-radius: 12px !important;
+  background: var(--bt-soft) !important;
+}
+.dkAuthTabs button {
+  min-height: 42px !important;
+  border: 0 !important;
+  border-radius: 9px !important;
+  background: transparent !important;
+  color: var(--bt-muted) !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+}
+.dkAuthTabs button.active { background: #fff !important; color: var(--bt-blue-strong) !important; box-shadow: var(--bt-shadow-sm) !important; }
+.dkAuthCard label { display: grid !important; gap: 7px !important; margin-top: 13px !important; color: var(--bt-body) !important; font-size: 13px !important; font-weight: 750 !important; }
+.dkAuthCard input,
+.dkOtpInput {
+  width: 100% !important;
+  min-height: 46px !important;
+  padding: 0 13px !important;
+  border: 1px solid var(--bt-line-strong) !important;
+  border-radius: 11px !important;
+  background: #fff !important;
+  color: var(--bt-text) !important;
+  font-size: 14px !important;
+}
+.dkAuthSubmit {
+  width: 100% !important;
+  min-height: 48px !important;
+  margin-top: 18px !important;
+  border: 0 !important;
+  border-radius: 11px !important;
+  background: var(--bt-blue) !important;
+  color: #fff !important;
+  font-size: 14px !important;
+  font-weight: 850 !important;
+  box-shadow: 0 9px 22px rgba(57,117,187,.20) !important;
+}
+.dkAuthSubmit:hover { background: var(--bt-blue-strong) !important; transform: translateY(-1px) !important; }
+.dkAuthTerms,
+.loginWalletHint,
+.authV6Trust { margin-top: 14px !important; color: var(--bt-muted) !important; font-size: 12.5px !important; line-height: 1.9 !important; }
+.authV6Intro h1 { margin: 0 0 6px !important; font-size: 21px !important; line-height: 1.55 !important; }
+.authV6Intro p { margin: 0 !important; color: var(--bt-muted) !important; font-size: 13px !important; }
+@media (min-width:700px) {
+  .dkAuthPage { padding-top: 52px !important; }
+  .dkAuthCard { padding: 28px !important; }
+}

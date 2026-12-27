@@ -1,0 +1,140 @@
+/* ---------- Catalog ---------- */
+.proBreadcrumb {
+  margin-bottom: 12px !important;
+  color: #8c96a5 !important;
+  font-size: 10px !important;
+}
+
+.catalogHero {
+  min-height: 118px !important;
+  display: grid !important;
+  grid-template-columns: 72px minmax(0, 1fr) auto !important;
+  gap: 18px !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 17px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+.catalogHero > div {
+  width: 72px !important;
+  height: 72px !important;
+  border: 1px solid #e9edf2 !important;
+  border-radius: 18px !important;
+  background: #f5f8fb !important;
+}
+
+.catalogHero h1 {
+  margin: 2px 0 4px !important;
+  font-size: 20px !important;
+}
+
+.catalogHero p {
+  max-width: 720px !important;
+  margin: 0 !important;
+  color: #778397 !important;
+  font-size: 10px !important;
+}
+
+.catalogHero > section > small {
+  color: var(--pro-primary) !important;
+  font-size: 9px !important;
+  font-weight: 740 !important;
+}
+
+.catalogHero > b {
+  align-self: center !important;
+  padding: 7px 11px !important;
+  border-radius: 10px !important;
+  background: #f5f7f9 !important;
+  color: #657286 !important;
+  font-size: 10px !important;
+}
+
+.proCatalogLayout {
+  grid-template-columns: 250px minmax(0, 1fr) !important;
+  gap: 14px !important;
+  margin-top: 14px !important;
+}
+
+.btReferenceCatalogLayout > * { min-width: 0; }
+
+.catalogFilters,
+.proCatalogFilters,
+.catalogFilterSidebar {
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 15px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+.catalogResults {
+  min-width: 0 !important;
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 15px !important;
+  background: #fff !important;
+  overflow: hidden !important;
+}
+
+.catalogSort {
+  min-height: 50px !important;
+  padding: 0 14px !important;
+  border-bottom: 1px solid var(--pro-border) !important;
+  background: #fff !important;
+  position: relative !important;
+  z-index: 3 !important;
+}
+
+.catalogSort > div > svg {
+  flex: 0 0 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+
+.catalogSort a,
+.catalogSort b,
+.catalogSort span {
+  font-size: 9px !important;
+}
+
+.catalogSort a.active {
+  color: var(--pro-primary) !important;
+  font-weight: 780 !important;
+}
+
+.proProductGrid,
+.productGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  padding: 12px !important;
+  border: 0 !important;
+  background: #fff !important;
+}
+
+.proProductGrid > .btProductCard,
+.productGrid > .btProductCard {
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 15px !important;
+  box-shadow: 0 2px 8px rgba(23, 34, 53, .025) !important;
+  transform: none !important;
+}
+
+.proProductGrid > .btProductCard:hover,
+.productGrid > .btProductCard:hover {
+  z-index: 2;
+  box-shadow: inset 0 0 0 1px #dbe2ea !important;
+}
+
+.catalogFilters button,
+.proCatalogFilters button,
+.catalogMobileFilterButton {
+  min-height: 42px !important;
+  border-radius: 10px !important;
+}
+
+.catalogResults .emptyState {
+  min-height: 280px !important;
+  padding: 32px 20px !important;
+  text-align: center !important;
+}

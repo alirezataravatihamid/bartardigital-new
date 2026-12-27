@@ -1,0 +1,315 @@
+/* Product workbench */
+.finalProductWorkbench { max-width: 1680px !important; }
+.finalProductWorkbench .productEditorTop {
+  min-height: 76px !important;
+  padding: 14px 14px !important;
+  margin-bottom: 10px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: var(--bd-shadow-sm) !important;
+}
+.productEditorTop > div:first-child > small { display: block !important; margin-bottom: 2px !important; color: var(--bd-orange) !important; font-size: 14px !important; font-weight: 700 !important; }
+.finalProductWorkbench .productEditorTop h1 { margin: 0 !important; font-size: clamp(19px, 3vw, 23px) !important; line-height: 1.45 !important; font-weight: 800 !important; }
+.editorTopActions { gap: 7px !important; }
+.productCompletion { gap: 7px !important; margin-top: 6px !important; }
+.productCompletion > span { width: 130px !important; height: 6px !important; background: #eef1f4 !important; }
+.productCompletion i { background: linear-gradient(90deg, var(--bd-blue), #5c9bd1) !important; }
+.productCompletion b { font-size: 14px !important; color: var(--bd-muted) !important; }
+.finalProductWorkbench .productEditorLayout { grid-template-columns: 1fr !important; gap: 10px !important; }
+.finalProductWorkbench .productEditorSidebar {
+  padding: 8px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 13.25px !important;
+  background: #fff !important;
+  box-shadow: var(--bd-shadow-sm) !important;
+}
+.productMiniPreview { min-height: 60px !important; gap: 9px !important; padding: 8px !important; border-radius: 9px !important; background: #f8fafc !important; }
+.productMiniPreview > img,
+.productMiniPreview > span { width: 44px !important; height: 44px !important; flex: 0 0 44px !important; border-radius: 8px !important; }
+.productMiniPreview b { font-size: 14px !important; line-height: 1.55 !important; }
+.productMiniPreview small { font-size: 14px !important; }
+.productMiniPreview strong { font-size: 14px !important; color: var(--bd-blue-strong) !important; }
+.finalProductWorkbench .productEditorSidebar > nav { gap: 4px !important; margin-top: 7px !important; }
+.finalProductWorkbench .productEditorSidebar > nav button {
+  min-height: 35px !important;
+  padding: 6px 10px !important;
+  border-radius: 8px !important;
+  color: var(--bd-muted) !important;
+  font-size: 14px !important;
+}
+.finalProductWorkbench .productEditorSidebar > nav button:hover { background: #f8fafc !important; color: var(--bd-text) !important; }
+.finalProductWorkbench .productEditorSidebar > nav button.active { background: var(--bd-blue-soft) !important; color: var(--bd-blue-strong) !important; font-weight: 800 !important; }
+.finalProductWorkbench .productEditorSidebar > nav em { margin-right: 5px !important; padding: 1px 5px !important; background: rgba(255,255,255,.8) !important; font-size: 14px !important; }
+.finalProductWorkbench .editorSection { padding: 15px !important; }
+.finalProductWorkbench .editorSection > header { margin-bottom: 14px !important; padding-bottom: 10px !important; border-bottom: 1px solid #edf0f3 !important; }
+.finalProductWorkbench .editorSection > header > small { display: block !important; margin-bottom: 2px !important; color: var(--bd-orange) !important; font-size: 14px !important; font-weight: 700 !important; }
+.finalProductWorkbench .editorSection > header h2 { margin: 0 !important; font-size: 15.5px !important; line-height: 1.5 !important; }
+.finalProductWorkbench .editorSection > header p { display: none !important; }
+.formGrid { gap: 10px !important; }
+.formGrid label { gap: 5px !important; }
+.productSetupGrid { gap: 11px !important; }
+.quickCommerceCard,
+.dalgaImportCard,
+.attributeBuilder,
+.shippingMethodChecks,
+.variantMediaEditor {
+  padding: 14px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 11px !important;
+  background: #fafbfc !important;
+}
+.quickCommerceCard h3,
+.dalgaImportCard h3,
+.attributeBuilder h3,
+.shippingMethodChecks h3 { margin-top: 0 !important; font-size: 14px !important; }
+.dalgaImportCard { background: #fffaf5 !important; border-color: #f2dfcc !important; }
+.contentSplit,
+.structuredEditorGrid,
+.relationPickerGrid { gap: 10px !important; }
+.variantTableWrap { border-radius: 10px !important; background: #fff !important; }
+.variantTable { min-width: 980px !important; }
+.variantTable th,
+.variantTable td { padding: 9px !important; font-size: 14px !important; }
+.variantTable th { background: #f8fafc !important; color: var(--bd-muted) !important; font-weight: 800 !important; }
+.variantTable td b { font-size: 14px !important; }
+.variantTable td small { font-size: 14px !important; color: var(--bd-muted) !important; }
+.warrantyMatrix,
+.inventoryMatrix { gap: 8px !important; }
+.warrantyMatrix > article,
+.inventoryMatrix > article { padding: 11px !important; border-radius: 10px !important; }
+.stickySaveBar {
+  min-height: 68px !important;
+  padding: 9px 13.25px calc(9px + env(safe-area-inset-bottom)) !important;
+  border-top: 1px solid var(--bd-line) !important;
+  background: rgba(255,255,255,.98) !important;
+  box-shadow: 0 -10px 28px rgba(16,24,40,.07) !important;
+}
+.stickySaveBar > div { gap: 7px !important; }
+.stickySaveBar .dirty,
+.stickySaveBar .saved { font-size: 14px !important; }
+.stickySaveBar .dirty { color: var(--bd-amber) !important; }
+.stickySaveBar .saved { color: var(--bd-green) !important; }
+
+/* Media library */
+.inlineMediaLibrary { padding: 14px !important; }
+.mediaLibraryHeader h3 { font-size: 14px !important; }
+.mediaWorkspace { gap: 11px !important; }
+.enterpriseMediaGrid { grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 8px !important; }
+.enterpriseMediaGrid > button { padding: 6px !important; border-radius: 9px !important; }
+.enterpriseMediaGrid > button:hover { border-color: #b9cce2 !important; }
+.enterpriseMediaGrid > button.selected { border-color: var(--bd-blue) !important; box-shadow: 0 0 0 2px rgba(57,117,187,.09) !important; }
+.enterpriseMediaGrid img { border-radius: 7px !important; }
+.enterpriseMediaGrid span { margin-top: 4px !important; font-size: 14px !important; }
+.enterpriseMediaGrid small { font-size: 14px !important; }
+.mediaInspector { padding: 11px !important; border-radius: 10px !important; }
+
+/* Post/editor surfaces */
+.editorGrid { gap: 10px !important; }
+.editorMain,
+.publishBox { padding: 14px !important; }
+.titleInput { min-height: 50px !important; font-size: 18px !important; font-weight: 700 !important; }
+.tiptapToolbar { top: var(--bd-topbar-height) !important; }
+
+/* Mobile-first table cards for product management */
+@media (max-width: 699px) {
+  .pageHead { align-items: flex-start !important; flex-direction: column !important; }
+  .pageActions { width: 100% !important; display: grid !important; grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+  .pageActions .primary:last-child { grid-column: 1 / -1 !important; }
+  .catalogSummary { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+  .filters.enterpriseFilters { position: sticky !important; top: calc(var(--bd-topbar-height) + 5px) !important; z-index: 15 !important; }
+  .filters.enterpriseFilters > input { flex-basis: 100% !important; }
+  .productTable { overflow: visible !important; border: 0 !important; background: transparent !important; box-shadow: none !important; }
+  .productTable > .th { display: none !important; }
+  .productTable .productTr:not(.th) {
+    min-width: 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0,1fr)) !important;
+    gap: 10px !important;
+    margin-bottom: 9px !important;
+    padding: 13.25px !important;
+    border: 1px solid var(--bd-line) !important;
+    border-radius: 13.25px !important;
+    background: #fff !important;
+    box-shadow: var(--bd-shadow-sm) !important;
+  }
+  .productTable .productTr:not(.th) > span { min-width: 0 !important; display: block !important; }
+  .productTable .productTr:not(.th) > span:first-child { position: absolute !important; margin: 4px !important; z-index: 1 !important; }
+  .productTable .productTr:not(.th) > .productCell { grid-column: 1 / -1 !important; display: grid !important; grid-template-columns: 58px minmax(0,1fr) !important; align-items: center !important; padding-bottom: 8px !important; border-bottom: 1px solid #edf0f3 !important; }
+  .productTable .productCell > img,
+  .productTable .productCell > i { width: 58px !important; height: 58px !important; }
+  .productTable .productTr:not(.th) > span[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    color: var(--bd-subtle);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .productTable .productTr:not(.th) > .rowActions { grid-column: 1 / -1 !important; display: grid !important; grid-template-columns: repeat(3, minmax(0,1fr)) !important; gap: 6px !important; padding-top: 3px !important; }
+  .productTable .rowAction { min-height: 34px !important; }
+  .productTable .emptyState { margin-top: 8px !important; }
+  .finalProductWorkbench .productEditorTop { align-items: stretch !important; flex-direction: column !important; }
+  .editorTopActions { display: grid !important; grid-template-columns: 1fr 1.25fr !important; }
+  .finalProductWorkbench .productEditorSidebar > nav { display: flex !important; overflow-x: auto !important; scrollbar-width: none !important; }
+  .finalProductWorkbench .productEditorSidebar > nav::-webkit-scrollbar { display: none !important; }
+  .finalProductWorkbench .productEditorSidebar > nav button { flex: 0 0 auto !important; white-space: nowrap !important; }
+  .stickySaveBar > div:first-child { min-width: 0 !important; }
+  .stickySaveBar > div:last-child { margin-right: auto !important; }
+  .stickySaveBar .secondary { display: none !important; }
+  .stickySaveBar .primary { min-width: 132px !important; }
+}
+
+@media (min-width: 700px) {
+  .page,
+  .finalProductWorkbench { padding-inline: 18px !important; }
+  .catalogSummary { grid-template-columns: repeat(4,minmax(0,1fr)) !important; }
+  .executiveKpis { grid-template-columns: repeat(3,minmax(0,1fr)) !important; }
+  .quickGrid { grid-template-columns: repeat(4,minmax(0,1fr)) !important; }
+  .formGrid.two { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  .formGrid.three { grid-template-columns: repeat(3,minmax(0,1fr)) !important; }
+  .contentSplit,
+  .structuredEditorGrid,
+  .relationPickerGrid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  .enterpriseMediaGrid { grid-template-columns: repeat(4,minmax(0,1fr)) !important; }
+  .panelNotificationPopover { right: auto !important; left: 0 !important; width: 410px !important; }
+}
+
+@media (min-width: 980px) {
+  .sidebar.finalSidebar {
+    width: var(--bd-sidebar-width) !important;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+  .adminMain { margin-right: var(--bd-sidebar-width) !important; }
+  .topbar { padding-inline: 22px !important; }
+  .topbarTitle .eyebrow { display: block !important; color: var(--bd-subtle) !important; font-size: 14px !important; }
+  .topbarTitle strong { font-size: 14px !important; }
+  .topbarSearch { display: flex !important; width: min(390px, 32vw) !important; }
+  .profileChip { width: auto !important; padding: 3px 8px 3px 5px !important; gap: 7px !important; }
+  .profileChip > span:not(.avatar),
+  .profileChip > .icon { display: block !important; }
+  .profileChip b { font-size: 14px !important; }
+  .profileChip small { font-size: 14px !important; }
+  .page { padding: 22px 24px 72px !important; }
+  .pageHead { margin-bottom: 16px !important; }
+  .executiveGrid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  .finalProductWorkbench { padding: 18px 22px 90px !important; }
+  .finalProductWorkbench .productEditorLayout { grid-template-columns: 260px minmax(0,1fr) !important; gap: 13.25px !important; }
+  .finalProductWorkbench .productEditorSidebar { position: sticky !important; top: calc(var(--bd-topbar-height) + 14px) !important; }
+  .finalProductWorkbench .productEditorSidebar > nav { display: grid !important; overflow: visible !important; }
+  .productSetupGrid { grid-template-columns: minmax(0,1fr) 310px !important; }
+  .mediaWorkspace { grid-template-columns: minmax(0,1fr) 300px !important; }
+  .editorGrid.enterprisePostEditor { grid-template-columns: minmax(0,1fr) 310px !important; }
+  .publishBox { top: calc(var(--bd-topbar-height) + 14px) !important; }
+  .stickySaveBar { right: var(--bd-sidebar-width) !important; padding-inline: 22px !important; }
+}
+
+@media (min-width: 1320px) {
+  .page { padding-inline: 30px !important; }
+  .executiveKpis { grid-template-columns: repeat(6,minmax(0,1fr)) !important; }
+  .executiveGrid { grid-template-columns: 1.15fr 1fr !important; }
+  .enterpriseMediaGrid { grid-template-columns: repeat(5,minmax(0,1fr)) !important; }
+}
+
+/* V13 — Product variants become scan-friendly cards on phones. */
+@media (max-width: 699px) {
+  .variantTableWrap {
+    overflow: visible !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  .variantTable,
+  .variantTable tbody,
+  .variantTable tr,
+  .variantTable td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .variantTable thead {
+    display: none !important;
+  }
+
+  .variantTable tbody {
+    display: grid !important;
+    gap: 13.25px !important;
+  }
+
+  .variantTable tr {
+    padding: 13.25px !important;
+    border: 1px solid var(--bd-line) !important;
+    border-radius: 14px !important;
+    background: #fff !important;
+    box-shadow: 0 5px 16px rgba(17, 32, 49, .045) !important;
+  }
+
+  .variantTable td {
+    display: grid !important;
+    grid-template-columns: 92px minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 8px 0 !important;
+    border: 0 !important;
+    border-bottom: 1px dashed #e7ebf0 !important;
+  }
+
+  .variantTable td:last-child {
+    border-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .variantTable td::before {
+    content: attr(data-label);
+    font-size: 14px;
+    font-weight: 750;
+    color: var(--bd-muted);
+  }
+
+  .variantTable td[data-label="تصویر"] .variantImagePicker {
+    width: 58px !important;
+    height: 58px !important;
+  }
+
+  .variantTable input,
+  .variantTable select,
+  .variantTable .moneyInput {
+    width: 100% !important;
+  }
+}
+
+
+/* V14 product workbench refinement */
+.finalProductWorkbench .productEditorTop { min-height: 86px !important; padding: 16px 18px !important; margin-bottom: 14px !important; border-radius: 14px !important; }
+.finalProductWorkbench .productEditorTop h1 { font-size: clamp(22px,3vw,27px) !important; }
+.productCompletion b { font-size: 12.5px !important; }
+.finalProductWorkbench .productEditorLayout { gap: 14px !important; }
+.finalProductWorkbench .productEditorSidebar { padding: 10px !important; border-radius: 14px !important; }
+.productMiniPreview { min-height: 72px !important; padding: 10px !important; }
+.productMiniPreview > img,.productMiniPreview > span { width: 52px !important; height: 52px !important; flex-basis:52px !important; }
+.productMiniPreview b { font-size: 13px !important; }
+.productMiniPreview small,.productMiniPreview strong { font-size: 12.5px !important; }
+.finalProductWorkbench .productEditorSidebar > nav { gap: 5px !important; margin-top: 9px !important; }
+.finalProductWorkbench .productEditorSidebar > nav button { min-height: 40px !important; padding: 8px 11px !important; font-size: 13px !important; }
+.finalProductWorkbench .editorSection { padding: 18px !important; }
+.finalProductWorkbench .editorSection > header { margin-bottom: 18px !important; padding-bottom: 13px !important; }
+.finalProductWorkbench .editorSection > header > small { font-size: 12.5px !important; }
+.finalProductWorkbench .editorSection > header h2 { font-size: 17px !important; }
+.variantTable th,.variantTable td { padding: 10px !important; font-size: 13px !important; }
+.variantTable td b { font-size: 13px !important; }
+.variantTable td small { font-size: 12.5px !important; }
+.warrantyMatrix > article,.inventoryMatrix > article { padding: 13px !important; border-radius: 12px !important; }
+.stickySaveBar { min-height: 74px !important; padding-block: 10px !important; }
+.stickySaveBar .dirty,.stickySaveBar .saved { font-size: 12.5px !important; }
+.inlineMediaLibrary { padding: 16px !important; }
+.mediaLibraryHeader h3 { font-size: 15px !important; }
+.enterpriseMediaGrid > button { padding: 7px !important; border-radius: 10px !important; }
+.enterpriseMediaGrid span,.enterpriseMediaGrid small { font-size: 12.5px !important; }
+.titleInput { min-height: 54px !important; font-size: 20px !important; }
+@media (min-width:980px){
+  .finalProductWorkbench { padding:22px 26px 96px !important; }
+  .finalProductWorkbench .productEditorLayout { grid-template-columns: 280px minmax(0,1fr) !important; gap:16px !important; }
+  .finalProductWorkbench .productEditorSidebar { top:calc(var(--bd-topbar-height) + 18px) !important; }
+}

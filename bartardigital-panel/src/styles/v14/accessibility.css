@@ -1,0 +1,18 @@
+/* Production interaction and visual quality */
+.page :where(button,.primary,.secondary,.btn,.rowAction,.textButton),
+.finalProductWorkbench :where(button,.primary,.secondary,.btn,.rowAction,.textButton) { min-height: 40px; }
+.page img,
+.finalProductWorkbench img { max-width: 100%; }
+.table,
+.tableScroll { scrollbar-color: #c8d0da transparent; scrollbar-width: thin; }
+.table::-webkit-scrollbar,
+.tableScroll::-webkit-scrollbar { height: 8px; width: 8px; }
+.table::-webkit-scrollbar-thumb,
+.tableScroll::-webkit-scrollbar-thumb { background: #c8d0da; border-radius: 99px; }
+.sidebarBackdrop { backdrop-filter: blur(2px); }
+.toast { max-width: min(420px, calc(100vw - 24px)) !important; font-size: 13px !important; line-height: 1.7 !important; }
+.adminSkeleton { animation-duration: 1.2s !important; }
+@media (min-width: 980px) {
+  .pageHead > div { max-width: 760px; }
+  .pageHead p { display: block !important; margin: 4px 0 0 !important; color: var(--bd-muted) !important; font-size: 13px !important; line-height: 1.7 !important; }
+}

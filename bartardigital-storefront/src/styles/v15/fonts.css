@@ -1,0 +1,17 @@
+@font-face {
+  font-family: IRANYekanX;
+  src: url("/fonts/IRANYekanXVF.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  --font-sans: IRANYekanX, Tahoma, Arial, sans-serif;
+}
+html body,
+html body button,
+html body input,
+html body textarea,
+html body select {
+  font-family: var(--font-sans) !important;
+}

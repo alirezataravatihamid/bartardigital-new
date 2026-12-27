@@ -1,0 +1,18 @@
+/* V13.2 — phone density: show useful context without oversized carousel cards. */
+@media (max-width: 699px) {
+  .amazingV4Rail,
+  .productRail,
+  .express3hRail,
+  .btProductRail {
+    grid-auto-columns: clamp(168px, 46vw, 190px) !important;
+  }
+  .btProductBody,
+  .productCardBody { min-height: 178px !important; padding: 8px 10px 13px !important; }
+  .btProductBody h3,
+  .productCardBody h3 { min-height: 48px !important; font-size: 13.25px !important; line-height: 1.85 !important; }
+  .btProductPrice strong { font-size: 13.75px !important; }
+  .btProductImage,
+  .productImage { padding: 10px 10px 4px !important; }
+  .btCategoryGrid { gap: 15px 3px !important; }
+  .homeCommandMain .smartImage { aspect-ratio: 2.25 / 1 !important; }
+}

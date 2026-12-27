@@ -1,0 +1,40 @@
+/* ---------- Brands + magazine ---------- */
+.btBrandRail {
+  gap: 8px !important;
+}
+
+.btBrandRail > a {
+  flex-basis: 130px !important;
+  min-height: 82px !important;
+  padding: 12px !important;
+  border: 1px solid #edf0f4 !important;
+  border-radius: 13px !important;
+  background: #fff !important;
+}
+
+.btBrandRail .smartImage {
+  height: 42px !important;
+}
+
+.btBrandRail img {
+  object-fit: contain !important;
+}
+
+.btBrandRail span {
+  color: #697589 !important;
+  font-size: 9px !important;
+}
+
+.homeMagazineGrid {
+  gap: 14px !important;
+}
+
+.homeMagazineLead,
+.homeMagazineList .blogCard,
+.voiceCardV10 {
+  border: 1px solid var(--pro-border) !important;
+  border-radius: 15px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+

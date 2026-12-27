@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import { CatalogView } from "@/components/CatalogView";import { api } from "@/lib/api";
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const{slug}=await params;const row=await api.brand(slug).then(r=>r.data).catch(()=>null);return{title:row?.seo?.meta_title||row?.meta_title||row?.name||"برند",description:row?.seo?.meta_description||row?.meta_description||row?.description||undefined}}
+export default async function Page({params}:{params:Promise<{slug:string}>}){const{slug}=await params;return <CatalogView params={{brand:slug}}/>}

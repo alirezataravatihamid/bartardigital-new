@@ -1,0 +1,42 @@
+{
+  "name": "@bartardigital/storefront",
+  "version": "2.1.0-enterprise",
+  "private": true,
+  "packageManager": "pnpm@10.15.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "predev": "node scripts/source-integrity.mjs",
+    "dev": "next dev --webpack -p 3000",
+    "prebuild": "node scripts/source-integrity.mjs",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "quality": "npm run lint && npm run typecheck && npm run build",
+    "cap:sync": "cap sync android",
+    "cap:android": "cap open android",
+    "cap:ios": "cap open ios",
+    "build:mobile": "node scripts/mobile.mjs"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.4.2",
+    "next": "16.2.12",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "sharp": "0.35.3",
+    "firebase": "12.8.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "8.4.2",
+    "@capacitor/cli": "8.4.2",
+    "@capacitor/ios": "8.4.2",
+    "@types/node": "24.10.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "eslint": "9.39.1",
+    "eslint-config-next": "16.2.12",
+    "typescript": "5.9.3"
+  }
+}

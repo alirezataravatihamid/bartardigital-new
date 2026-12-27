@@ -1,0 +1,27 @@
+@media (min-width:700px){
+  .page,.finalProductWorkbench{padding-inline:18px!important}
+  .catalogSummary,.executiveKpis{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .quickGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .formGrid.two{grid-template-columns:repeat(2,minmax(0,1fr))!important}.formGrid.three{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .contentSplit,.structuredEditorGrid,.relationPickerGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .enterpriseMediaGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .panelNotificationPopover{position:absolute!important;top:48px!important;right:auto!important;left:0!important;width:390px!important}
+}
+@media (min-width:980px){
+  .sidebar.finalSidebar{transform:none!important}
+  .sidebarClose,.sidebarBackdrop,.mobileMenuButton{display:none!important}
+  .adminMain{margin-right:var(--bd-sidebar-width)!important}
+  .topbar{height:64px!important;padding:0 22px!important}
+  .topbarTitle strong{font-size:14px!important}.topbarTitle .eyebrow{display:block!important;font-size:8px!important;color:#8a96a2!important}
+  .topbarSearch{display:flex!important;width:min(360px,30vw)!important;height:38px!important}
+  .profileChip{width:auto!important;padding:3px 6px 3px 9px!important;justify-content:flex-start!important}.profileChip>span:not(.avatar),.profileChip>.icon{display:block!important}
+  .page{padding:22px 24px 72px!important}
+  .pageHead h1{font-size:21px!important}
+  .executiveGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .finalProductWorkbench{padding:18px 22px 90px!important}.finalProductWorkbench .productEditorLayout{grid-template-columns:235px minmax(0,1fr)!important;gap:12px!important}.finalProductWorkbench .productEditorSidebar{position:sticky!important;top:78px!important}.finalProductWorkbench .productEditorSidebar>nav{display:grid!important;overflow:visible!important}.productSetupGrid{grid-template-columns:minmax(0,1fr) 300px!important}.mediaWorkspace{grid-template-columns:minmax(0,1fr) 290px!important}.editorGrid.enterprisePostEditor{grid-template-columns:minmax(0,1fr) 300px!important}.publishBox{position:sticky!important;top:78px!important}
+  .stickySaveBar{right:var(--bd-sidebar-width)!important;padding-inline:22px!important}
+}
+@media (min-width:1280px){
+  .page{padding-inline:30px!important}.executiveGrid{grid-template-columns:1.35fr 1fr!important}.enterpriseMediaGrid{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

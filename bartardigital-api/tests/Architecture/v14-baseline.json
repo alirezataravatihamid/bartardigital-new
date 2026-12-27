@@ -1,0 +1,309 @@
+{
+  "source": "BartarDigital-V14-Production(1).zip",
+  "source_sha256": "9c1984fc58cee6581e5f54821e9825efad087c3c5cbe177829edb0635c058046",
+  "controllers": {
+    "app/Http/Controllers/Api/V1/AccountController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 8
+    },
+    "app/Http/Controllers/Api/V1/Admin/AccountingController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/AutoPricingController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/BackupController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Admin/CatalogController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 4
+    },
+    "app/Http/Controllers/Api/V1/Admin/CouponController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/CustomerController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Admin/CustomerGroupController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/DashboardController.php": {
+      "database_facades": 2,
+      "transactions": 0,
+      "model_queries": 21
+    },
+    "app/Http/Controllers/Api/V1/Admin/DeliverySlotController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/EditorialAuthorController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 3
+    },
+    "app/Http/Controllers/Api/V1/Admin/MarketingController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Admin/OperationsController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 5
+    },
+    "app/Http/Controllers/Api/V1/Admin/OrderController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Admin/ProductQuestionController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/ReviewController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Admin/SellerController.php": {
+      "database_facades": 1,
+      "transactions": 0,
+      "model_queries": 5
+    },
+    "app/Http/Controllers/Api/V1/Admin/SellerProductRequestController.php": {
+      "database_facades": 1,
+      "transactions": 0,
+      "model_queries": 9
+    },
+    "app/Http/Controllers/Api/V1/Admin/SellerSettlementController.php": {
+      "database_facades": 1,
+      "transactions": 0,
+      "model_queries": 7
+    },
+    "app/Http/Controllers/Api/V1/Admin/ShippingMethodController.php": {
+      "database_facades": 2,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/ShippingZoneController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Admin/SystemHealthController.php": {
+      "database_facades": 1,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Admin/WarrantyController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/HeartbeatController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Public/BlogController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 3
+    },
+    "app/Http/Controllers/Api/V1/Public/CartController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 6
+    },
+    "app/Http/Controllers/Api/V1/Public/CatalogController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 4
+    },
+    "app/Http/Controllers/Api/V1/Public/CatalogExperienceController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 4
+    },
+    "app/Http/Controllers/Api/V1/Public/CheckoutController.php": {
+      "database_facades": 1,
+      "transactions": 0,
+      "model_queries": 15
+    },
+    "app/Http/Controllers/Api/V1/Public/CommentController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 3
+    },
+    "app/Http/Controllers/Api/V1/Public/ExpressDeliveryController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Public/PageController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Public/PriceAlertController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 1
+    },
+    "app/Http/Controllers/Api/V1/Public/PromotionController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 2
+    },
+    "app/Http/Controllers/Api/V1/Public/ReviewController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 4
+    },
+    "app/Http/Controllers/Api/V1/Public/SellerReviewController.php": {
+      "database_facades": 2,
+      "transactions": 0,
+      "model_queries": 3
+    },
+    "app/Http/Controllers/Api/V1/Public/StoreExperienceController.php": {
+      "database_facades": 0,
+      "transactions": 0,
+      "model_queries": 6
+    },
+    "app/Http/Controllers/Api/V1/Seller/SellerPortalController.php": {
+      "database_facades": 2,
+      "transactions": 0,
+      "model_queries": 33
+    }
+  },
+  "migrations": {
+    "2026_01_09_000001_complete_commerce_core.php": {
+      "tables": [
+        "brands",
+        "coupon_usages",
+        "coupons",
+        "customer_addresses",
+        "order_items",
+        "orders",
+        "payment_transactions",
+        "product_categories",
+        "product_reviews",
+        "products",
+        "sellers",
+        "shipping_methods",
+        "wishlists"
+      ],
+      "sha256": "3686da0ee9a6849061d15458eef2cd0403639d13f5d131e0813bd733769285cd"
+    },
+    "2026_01_10_000001_add_enterprise_catalog_fields.php": {
+      "tables": [
+        "brands",
+        "product_categories",
+        "products"
+      ],
+      "sha256": "b113fcc2bbe684bf27bb8a6b8a9da0d4a88fa59f07ba86ebd49a7cc44a7a64a3"
+    },
+    "2026_01_11_000001_add_marketplace_experience_features.php": {
+      "tables": [
+        "price_alerts",
+        "product_answers",
+        "product_price_histories",
+        "product_questions",
+        "products",
+        "seller_offers"
+      ],
+      "sha256": "e11c2ca3a18a99da147faba3925a33e127567e38fffdd6ccf5aaaff2f3ef21aa"
+    },
+    "2026_01_12_000001_enterprise_marketplace_v1.php": {
+      "tables": [
+        "cart_items",
+        "delivery_slots",
+        "order_items",
+        "orders",
+        "product_warranty",
+        "products",
+        "roles",
+        "shipping_method_zone",
+        "shipping_zones",
+        "users",
+        "wallet_accounts",
+        "wallet_transactions",
+        "warranties"
+      ],
+      "sha256": "d270e5f024be0140eb217084cc8f34e8884470685baaa8aec2b81e5138cad9fd"
+    },
+    "2026_01_13_000001_marketplace_seller_experience.php": {
+      "tables": [
+        "seller_product_requests",
+        "seller_reviews",
+        "seller_shipments",
+        "sellers"
+      ],
+      "sha256": "f8ce87b5a0b68090ec9433dc858812ba5945733ff1e5d636b8a1e11b72338e37"
+    },
+    "2026_08_07_000001_upgrade_promotion_engine.php": {
+      "tables": [
+        "coupons",
+        "customer_group_user",
+        "customer_groups",
+        "orders"
+      ],
+      "sha256": "272b7cd22eef2465663f8bfb325f88f182954e0450014d994f2044b29d14f24c"
+    },
+    "2026_08_07_000002_complete_seller_operations.php": {
+      "tables": [
+        "seller_return_requests",
+        "seller_settlements"
+      ],
+      "sha256": "6ac2bdd516135b69748e2875ee4a1dc1c0c2601f76eb1de8cbada39cdba1a69d"
+    },
+    "2026_08_08_000001_add_enterprise_operations_suite.php": {
+      "tables": [
+        "auto_pricing_rules",
+        "database_backups",
+        "inventory_movements",
+        "marketing_contacts",
+        "order_items",
+        "products",
+        "warranties"
+      ],
+      "sha256": "88864cea40235481de23930d35d22877ea8c10553c2efb91c0a6cb4affd318f6"
+    },
+    "2026_08_08_000003_create_accounting_ledger_tables.php": {
+      "tables": [
+        "accounting_accounts",
+        "accounting_journal_entries",
+        "accounting_journal_lines"
+      ],
+      "sha256": "2bdfe9af9c4ce8bee9a30a4b047a07af7050fc5286c66a06d7c1c046de4308b6"
+    },
+    "2026_08_08_000004_add_read_path_performance_indexes.php": {
+      "tables": [
+        "cms_content_likes",
+        "cms_content_views",
+        "cms_contents",
+        "product_reviews",
+        "products",
+        "seller_offers"
+      ],
+      "sha256": "552fcf2668b0154df1442ddd86b2cc51137f984ab82e6ab5295b7f74172f781c"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+/* V13.1 — deterministic mobile navigation; closes on backdrop, route change and Escape. */
+.btMobileMenuTrigger {
+  width: 40px !important;
+  height: 40px !important;
+  display: grid !important;
+  place-items: center !important;
+  padding: 0 !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: var(--bt-body) !important;
+}
+.btMobileMenuTrigger svg { width: 21px !important; height: 21px !important; }
+.btMobileMenuLayer { position: fixed !important; inset: 0 !important; z-index: 120 !important; }
+.btMobileMenuBackdrop {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: rgba(15,23,32,.48) !important;
+}
+.btMobileMenuLayer .btMobileDrawer {
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: auto !important;
+  overscroll-behavior: contain !important;
+}
+.btMobileDrawerTop {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 13px !important;
+}
+.btMobileDrawerTop > button {
+  width: 40px !important;
+  height: 40px !important;
+  display: grid !important;
+  place-items: center !important;
+  flex: 0 0 40px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: var(--bt-body) !important;
+}
+

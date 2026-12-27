@@ -1,0 +1,17 @@
+{
+  "name": "@bartardigital/contracts",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.15.0",
+  "scripts": {
+    "lint:openapi": "redocly lint openapi.yaml",
+    "generate": "openapi-typescript openapi.yaml -o generated/api-types.ts",
+    "typecheck": "tsc --noEmit",
+    "quality": "pnpm lint:openapi && pnpm generate && pnpm typecheck"
+  },
+  "devDependencies": {
+    "@redocly/cli": "1.34.5",
+    "openapi-typescript": "7.10.1",
+    "typescript": "5.9.3"
+  }
+}

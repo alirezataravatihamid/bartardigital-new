@@ -1,0 +1,980 @@
+:root {
+  --bd-blue: #2159a8;
+  --bd-orange: #f38b25;
+  --bd-ink: #172b47;
+  --bd-text: #34445a;
+  --bd-muted: #68798c;
+  --bd-soft: #f4f6fa;
+  --bd-line: #e2e8f0;
+  --bd-sidebar: #fff;
+  --bd-sidebar-hover: #f3f6fb;
+  --bd-sidebar-active: #eaf1fc;
+  --bd-sidebar-width: 242px;
+  --bd-control-height: 44px;
+  --bd-radius: 12px;
+  --bd-font: 14px;
+}
+.page h1 {
+  font-size: 22px !important;
+  line-height: 1.7 !important;
+  letter-spacing: 0 !important;
+}
+.page h2 {
+  font-size: 18px !important;
+  line-height: 1.75 !important;
+}
+.page h3 {
+  font-size: 16px !important;
+  line-height: 1.8 !important;
+}
+.pageHead {
+  margin-bottom: 24px !important;
+}
+.pageHead p {
+  color: var(--bd-muted) !important;
+  font-size: 14px !important;
+  margin-top: 5px !important;
+}
+.page input,
+.page select,
+.page textarea {
+  font-size: 14px !important;
+}
+.page .primary,
+.page .secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  font-size: 14px !important;
+}
+.page .primary {
+  background: var(--bd-blue) !important;
+  border: 1px solid var(--bd-blue) !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+}
+.page .secondary {
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 9px !important;
+  background: #fff !important;
+  color: var(--bd-text) !important;
+}
+.sidebar.finalSidebar {
+  border-inline-end: 1px solid var(--bd-line) !important;
+  box-shadow: none !important;
+  color: var(--bd-text) !important;
+}
+.sidebar .adminLogo b {
+  color: var(--bd-ink) !important;
+}
+.sidebar .adminLogo small,
+.sidebar .profile small {
+  color: var(--bd-muted) !important;
+}
+.sidebar .brandMark {
+  background: var(--bd-blue) !important;
+  box-shadow: none !important;
+}
+.sidebar .workspacePill {
+  background: #f5f7fb !important;
+  color: var(--bd-text) !important;
+  border: 1px solid var(--bd-line);
+}
+.sidebar .liveDot {
+  display: none;
+}
+.sidebar nav a {
+  color: #43536b !important;
+  font-size: 14px !important;
+}
+.sidebar nav a:hover {
+  background: #f5f7fb !important;
+  color: var(--bd-blue) !important;
+}
+.sidebar nav a.active {
+  color: var(--bd-blue) !important;
+  background: var(--bd-sidebar-active) !important;
+  box-shadow: inset -3px 0 var(--bd-blue) !important;
+}
+.sidebar .navIcon,
+.sidebar nav a.active .navIcon {
+  color: inherit !important;
+}
+.sidebar .sidebarGroup > button,
+.sidebar .sidebarGroup.open > button {
+  color: #6d7c90 !important;
+  font-size: 12.5px !important;
+  letter-spacing: 0;
+}
+.sidebar .sidebarGroup > button:hover {
+  color: var(--bd-ink) !important;
+  background: #f5f7fb !important;
+}
+.sidebar .profile {
+  border-top: 1px solid var(--bd-line);
+  color: var(--bd-text);
+}
+.sidebar .sidebarClose {
+  color: var(--bd-ink);
+  background: #f4f6f9 !important;
+}
+.sidebarSearch {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px;
+  border: 1px solid var(--bd-line);
+  border-radius: 9px;
+  background: #f9fafc;
+}
+.sidebarSearch input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--bd-text);
+  font-size: 13px;
+}
+.sidebarSearch svg {
+  width: 17px;
+  flex-shrink: 0;
+  color: var(--bd-muted);
+}
+.sidebarSearch input:focus {
+  box-shadow: none !important;
+}
+.sidebarSearchResults {
+  display: grid;
+  gap: 4px;
+  overflow: auto;
+}
+.topbar {
+  position: sticky !important;
+  top: 0;
+  z-index: 70 !important;
+  height: 68px !important;
+}
+.commandTrigger {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--bd-line);
+  background: #f5f7fa;
+  color: var(--bd-muted);
+  border-radius: 9px;
+  padding: 8px 12px;
+  font-size: 14px;
+  text-align: start;
+}
+.commandTrigger kbd {
+  margin-inline-start: 20px;
+  background: white;
+  padding: 1px 5px;
+  border: 1px solid var(--bd-line);
+  border-radius: 4px;
+  font-size: 12.5px;
+  direction: ltr;
+}
+.panelDialog {
+  border: 0;
+  padding: 0;
+  border-radius: 16px;
+  width: min(620px, calc(100vw - 24px));
+  max-height: calc(100dvh - 48px);
+  color: var(--bd-text);
+  background: #fff;
+  box-shadow: 0 25px 100px #142b4a35;
+}
+.panelDialogWide {
+  width: min(880px, calc(100vw - 24px));
+}
+.panelDialog::backdrop {
+  background: #12213c70;
+  backdrop-filter: blur(3px);
+}
+.panelDialogContent {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 48px);
+}
+.panelDialogContent > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--bd-line);
+  flex-shrink: 0;
+}
+.panelDialogContent > header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.panelDialogContent > footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 22px;
+  border-top: 1px solid var(--bd-line);
+  flex-shrink: 0;
+}
+.panelDialogContent button {
+  font-size: 14px;
+}
+.panelDialogContent .primary,
+.panelDialogContent .secondary {
+  min-height: 42px;
+  border-radius: 9px;
+  padding: 9px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.commandInput {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--bd-line);
+}
+.commandInput input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  padding: 8px;
+  font-size: 16px;
+  background: transparent;
+}
+.commandResults {
+  overflow: auto;
+  padding: 10px;
+  min-height: 160px;
+}
+.commandResults > small {
+  display: block;
+  padding: 8px 12px;
+  color: var(--bd-muted);
+}
+.commandResults a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 8px;
+  min-height: 46px;
+  font-size: 14px;
+}
+.commandResults a:hover,
+.commandResults a:focus {
+  background: #edf3fc;
+  color: var(--bd-blue);
+}
+.commandResults a > svg {
+  width: 20px;
+}
+.commandResults a > small {
+  margin-inline-start: auto;
+  color: var(--bd-muted);
+}
+.commandResults p {
+  padding: 16px;
+  font-size: 14px;
+}
+.panelBottomNav {
+  display: none;
+}
+.workspaceWelcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.workspaceWelcome h1 {
+  margin: 4px 0;
+}
+.workspaceWelcome p {
+  color: var(--bd-muted);
+  margin: 0;
+  font-size: 14px;
+}
+.workspaceEyebrow {
+  color: var(--bd-blue);
+  font-size: 13px;
+  font-weight: 600;
+}
+.workspaceDate {
+  font-size: 13px;
+  color: var(--bd-muted);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.workspaceActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.workspaceMetrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.workspaceMetric {
+  padding: 20px;
+  background: white;
+  border: 1px solid var(--bd-line);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.workspaceMetric > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--bd-muted);
+}
+.workspaceMetric > header svg {
+  width: 20px;
+  color: var(--bd-blue);
+}
+.workspaceMetric strong {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  font-size: 24px;
+  line-height: 1.6;
+  color: var(--bd-ink);
+  font-weight: 750;
+  flex-wrap: wrap;
+}
+.workspaceMetric strong small {
+  font-size: 12.5px;
+  color: var(--bd-muted);
+  font-weight: 500;
+}
+.workspaceMetric > small {
+  font-size: 12.5px;
+  color: var(--bd-muted);
+}
+.workspaceMetric.accent {
+  background: var(--bd-blue);
+  border-color: var(--bd-blue);
+}
+.workspaceMetric.accent > header,
+.workspaceMetric.accent > header svg,
+.workspaceMetric.accent strong,
+.workspaceMetric.accent strong small,
+.workspaceMetric.accent > small {
+  color: white;
+}
+.workspaceColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(300px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.workspaceCard {
+  background: white;
+  border: 1px solid var(--bd-line);
+  border-radius: 12px;
+  min-width: 0;
+  overflow: hidden;
+}
+.workspaceCard > header {
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #f0f3f8;
+}
+.workspaceCard > header h2 {
+  margin: 0;
+  font-size: 16px !important;
+}
+.workspaceCard > header a {
+  color: var(--bd-blue);
+  font-size: 13px;
+}
+.workspaceCard > header small {
+  font-size: 12.5px;
+  color: var(--bd-muted);
+}
+.workspaceCardBody {
+  padding: 20px 22px;
+}
+.workspaceCardStack {
+  display: grid;
+  gap: 20px;
+}
+.workspaceTask {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px 22px;
+  border-bottom: 1px solid #f0f3f8;
+}
+.workspaceTask:last-child {
+  border-bottom: 0;
+}
+.workspaceTask:hover {
+  background: #f8faff;
+}
+.workspaceTask > i {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #eaf1fb;
+  color: var(--bd-blue);
+  flex-shrink: 0;
+}
+.workspaceTask > i.warning {
+  background: #fff3e7;
+  color: #9e550f;
+}
+.workspaceTask > i svg {
+  width: 20px;
+}
+.workspaceTask > div {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+.workspaceTask b {
+  font-size: 14px;
+}
+.workspaceTask small {
+  font-size: 12.5px;
+  color: var(--bd-muted);
+}
+.workspaceTask > strong {
+  font-size: 20px;
+  font-weight: 650;
+  color: var(--bd-ink);
+}
+.workspaceTask > svg {
+  width: 16px;
+  color: #91a0b2;
+}
+.workspaceChart {
+  height: 250px;
+  padding: 20px 18px 10px;
+  display: flex;
+  flex-direction: column;
+}
+.workspaceChart svg {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  overflow: visible;
+}
+.workspaceChartLabels {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  font-size: 12.5px;
+  color: var(--bd-muted);
+  direction: ltr;
+}
+.workspaceChartEmpty {
+  display: grid;
+  place-items: center;
+  height: 200px;
+  color: var(--bd-muted);
+}
+.workspaceTableWrap {
+  overflow-x: auto;
+}
+.workspaceTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.workspaceTable th {
+  background: #f8fafc;
+  color: var(--bd-muted);
+  padding: 13px 18px;
+  text-align: start;
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.workspaceTable td {
+  padding: 17px 18px;
+  border-bottom: 1px solid #edf1f6;
+}
+.workspaceTable tr:last-child td {
+  border: 0;
+}
+.workspaceTable tbody tr:hover {
+  background: #fafcff;
+}
+.workspaceTable td a {
+  color: var(--bd-blue);
+  font-weight: 600;
+}
+.workspaceTable td small {
+  display: block;
+  color: var(--bd-muted);
+  font-size: 12.5px;
+  margin-top: 5px;
+}
+.workspaceBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  color: #52647a;
+  background: #f0f3f7;
+  border-radius: 6px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+.workspaceBadge.success {
+  color: #16704d;
+  background: #e9f7f0;
+}
+.workspaceBadge.warning {
+  color: #99510d;
+  background: #fff3df;
+}
+.workspaceBadge.danger {
+  color: #b33a41;
+  background: #ffedef;
+}
+.workspaceShortcuts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.workspaceShortcuts a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid var(--bd-line);
+  border-radius: 10px;
+  padding: 18px;
+  font-size: 14px;
+}
+.workspaceShortcuts a:hover {
+  border-color: #9ab7e0;
+  color: var(--bd-blue);
+}
+.workspaceShortcuts svg {
+  width: 20px;
+  color: var(--bd-blue);
+}
+.workspaceEmpty {
+  padding: 35px 20px;
+  text-align: center;
+  color: var(--bd-muted);
+}
+.workspaceSkeleton {
+  height: 130px;
+  background: linear-gradient(100deg, #e9eef5 30%, #f8fafc 50%, #e9eef5 70%);
+  background-size: 200% 100%;
+  animation: workspacePulse 1.5s ease infinite;
+  border-radius: 12px;
+}
+@keyframes workspacePulse {
+  to {
+    background-position: -200% 0;
+  }
+}
+.skipPanel {
+  position: fixed;
+  top: -100px;
+  inset-inline-start: 20px;
+  z-index: 1000;
+  padding: 12px;
+  background: #fff;
+  border: 2px solid var(--bd-blue);
+}
+.skipPanel:focus {
+  top: 12px;
+}
+@media (min-width: 980px) {
+  .page {
+    padding: 26px 28px !important;
+  }
+  .sidebarBackdrop {
+    display: none;
+  }
+}
+@media (max-width: 1199px) {
+  .workspaceMetrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .workspaceColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .workspaceShortcuts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .commandTrigger > span {
+    display: none;
+  }
+}
+@media (max-width: 979px) {
+  .page {
+    padding: 18px 14px 94px !important;
+  }
+  .panelBottomNav {
+    position: fixed;
+    bottom: 0;
+    inset-inline: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 7px 5px calc(7px + env(safe-area-inset-bottom));
+    background: #fffffffa;
+    border-top: 1px solid var(--bd-line);
+    z-index: 75;
+  }
+  .panelBottomNav a,
+  .panelBottomNav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 48px;
+    border: 0;
+    background: transparent;
+    color: var(--bd-muted);
+    font-size: 12.5px;
+  }
+  .panelBottomNav svg {
+    width: 21px;
+    height: 21px;
+  }
+  .panelBottomNav .active {
+    color: var(--bd-blue);
+    font-weight: 700;
+  }
+  .commandTrigger {
+    min-width: 40px;
+    padding: 8px;
+  }
+  .commandTrigger kbd {
+    display: none;
+  }
+  .workspaceMetric {
+    padding: 15px;
+    gap: 6px;
+  }
+  .workspaceMetric strong {
+    font-size: 21px;
+  }
+  .workspaceMetrics {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .workspaceWelcome {
+    gap: 14px;
+  }
+  .workspaceWelcome h1,
+  .page h1 {
+    font-size: 20px !important;
+  }
+  .workspaceCard > header,
+  .workspaceCardBody,
+  .workspaceTask {
+    padding: 16px;
+  }
+  .workspaceShortcuts a {
+    padding: 14px;
+    font-size: 13px;
+  }
+  .workspaceTable {
+    min-width: 540px;
+  }
+  .sidebar.finalSidebar {
+    box-shadow: -15px 0 50px #12213c22 !important;
+  }
+}
+@media (max-width: 480px) {
+  .panelDialog {
+    margin: auto 0 0;
+    width: 100%;
+    max-width: 100%;
+    max-height: 92dvh;
+    border-radius: 18px 18px 0 0;
+  }
+  .panelDialogContent {
+    max-height: 92dvh;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .workspaceMetric strong {
+    font-size: 19px;
+  }
+  .workspaceMetric > header {
+    font-size: 12.5px;
+  }
+  .workspaceMetric > header svg {
+    width: 18px;
+  }
+}
+
+.chartControls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px 22px 0;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--bd-muted);
+}
+.chartControls > div {
+  display: flex;
+  padding: 3px;
+  border: 1px solid var(--bd-line);
+  border-radius: 7px;
+}
+.chartControls button {
+  border: 0;
+  padding: 4px 10px;
+  background: transparent;
+  color: var(--bd-muted);
+  border-radius: 5px;
+  font-size: 12.5px;
+}
+.chartControls button.active {
+  color: var(--bd-blue);
+  background: #edf3fc;
+}
+.chartData {
+  padding: 0 22px 14px;
+  font-size: 12.5px;
+  color: var(--bd-muted);
+}
+.chartData summary {
+  cursor: pointer;
+}
+.chartData table {
+  width: 100%;
+  max-height: 160px;
+  display: block;
+  overflow: auto;
+  margin-top: 12px;
+}
+.chartData th,
+.chartData td {
+  text-align: start;
+  padding: 4px 15px;
+  font-weight: 500;
+}
+.dashboardContentStats {
+  display: flex;
+  gap: 30px;
+}
+.dashboardContentStats > div {
+  display: grid;
+  gap: 7px;
+}
+.dashboardContentStats strong {
+  font-size: 22px;
+  color: var(--bd-blue);
+}
+.dashboardContentStats span {
+  font-size: 12.5px;
+  color: var(--bd-muted);
+}
+.sellerWelcomeIdentity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.sellerWelcomeIdentity > img {
+  border-radius: 12px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--bd-line);
+}
+.sellerWorkspaceAvatar {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--bd-blue);
+  border: 1px solid var(--bd-line);
+}
+.sellerMoneySummary,
+.sellerQuality {
+  padding: 8px 22px;
+}
+.sellerMoneySummary > div,
+.sellerQuality > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f3f7;
+}
+.sellerMoneySummary > div:last-child,
+.sellerQuality > div:last-child {
+  border: 0;
+}
+.sellerMoneySummary span,
+.sellerQuality span {
+  color: var(--bd-muted);
+}
+.sellerMoneySummary .net {
+  color: #13714c;
+}
+.sellerMoneySummary .net span {
+  color: inherit;
+}
+
+.bartarWorkspace .bdAdminBrand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  text-decoration: none;
+}
+.bartarWorkspace .bdAdminBrand img { width: 120px; height: 42px; object-fit: contain; }
+.bartarWorkspace .bdAdminBrand small { color: #49617a; font-size: 13px; }
+.bartarWorkspace .finalSidebar .adminLogo {
+  min-height: 84px !important;
+  padding: 12px 14px !important;
+  margin-bottom: 8px !important;
+  border-bottom: 1px solid #e2eaf3;
+}
+.bartarWorkspace .finalSidebar .sidebarGroup.open > button { color: #224d83; background: #eaf2fc; }
+.bartarWorkspace .finalSidebar :is(.groupedSidebarNav, .sellerCompactNav) a.active {
+  box-shadow: inset -3px 0 #f58b2e;
+}
+.bartarWorkspace .adminMain { min-width: 0; background: #f4f7fb; }
+.bartarWorkspace .topbar { box-shadow: none !important; border-bottom: 1px solid #dce7f2 !important; }
+.bartarWorkspace .topbarTitle { min-width: 0; }
+.bartarWorkspace .topbarTitle strong { text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+.bartarWorkspace .topbar .profileChip { flex: none; min-height: 40px; }
+.bartarWorkspace .workspaceWelcome {
+  border: 1px solid #dce7f2 !important;
+  border-radius: 16px !important;
+  background: linear-gradient(115deg, #fff, #edf5fc) !important;
+  box-shadow: none !important;
+}
+.bartarWorkspace .dashboardWorkflows {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.bartarWorkspace .dashboardWorkflows a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1px solid #dce7f2;
+  border-radius: 10px;
+  color: #244f84;
+  font-weight: 750;
+  font-size: 13px;
+}
+.bartarWorkspace .dashboardWorkflows a:hover { border-color: #86a7c9; background: #f1f7fd; }
+.bartarWorkspace .dashboardWorkflows svg { width: 17px; height: 17px; flex: none; }
+.bartarWorkspace .productEditorTop h1 { overflow-wrap: anywhere; }
+.bartarWorkspace .editorSection > header { border-bottom: 1px solid #dce7f2; padding-bottom: 12px; }
+.bartarWorkspace :is(.workspaceTableWrap, .tableScroll, .bulkScroll) { max-inline-size: 100%; }
+.bartarWorkspace .settlementAdminGrid { gap: 14px !important; }
+.bartarWorkspace .settlementAdminCard { box-shadow: none !important; border-color: #dce7f2 !important; }
+@media (max-width: 650px) {
+  .bartarWorkspace .dashboardWorkflows { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bartarWorkspace .topbar { gap: 7px !important; }
+  .bartarWorkspace .topbar .profileChip { width: 36px !important; padding: 5px !important; }
+  .bartarWorkspace .topbar .profileChip > span { display: none !important; }
+  .bartarWorkspace .pageHead { gap: 10px !important; }
+  .bartarWorkspace .editorSection > header { flex-wrap: wrap; }
+}
+.bartarWorkspace .sellerSettlementTools {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 12px;
+  padding-block: 12px;
+}
+.bartarWorkspace .sellerSettlementTools label { display: grid; gap: 5px; min-width: 0; }
+.bartarWorkspace .sellerSettlementTools :is(input, select) { min-width: 0; width: 100%; }
+.bartarWorkspace .shippingWorkspace .adminTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+  padding: 6px;
+  border-radius: 12px;
+  border: 1px solid #dce7f2;
+  background: #fff;
+}
+.bartarWorkspace .shippingWorkspace .adminTabs button { min-height: 42px; padding-inline: 12px; }
+.bartarWorkspace .shippingWorkspace .adminTabs button.active { background: #eaf2fc; color: #244f84; }
+@media (max-width: 650px) {
+  .bartarWorkspace .sellerSettlementTools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bartarWorkspace .sellerSettlementTools > button { grid-column: 1 / -1; justify-self: start; }
+}
+
+.bartarWorkspace .topbar .topbarActions {
+  display: flex !important;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 8px !important;
+  width: auto !important;
+}
+.bartarWorkspace .topbar :is(.commandTrigger, .profileChip) {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: auto !important;
+  min-width: 40px !important;
+  height: 42px !important;
+  padding: 0 10px !important;
+  white-space: nowrap;
+}
+.bartarWorkspace .topbar .commandTrigger span { display: inline !important; white-space: nowrap; }
+.bartarWorkspace .topbar .commandTrigger kbd { display: none !important; }
+.bartarWorkspace .topbar :is(.commandTrigger, .profileChip) svg { width: 16px !important; height: 16px !important; flex: none; }
+.bartarWorkspace .bulkFilterPanel .bulkSearchLine {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center !important;
+  gap: 8px;
+}
+.bartarWorkspace .bulkFilterPanel .bulkSearch {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 8px;
+}
+.bartarWorkspace .bulkFilterPanel .bulkSearch > input { width: 100%; min-width: 0; }
+.bartarWorkspace .bulkFilterPanel .bulkSearchLine > button { white-space: nowrap; padding-inline: 10px !important; }
+.bartarWorkspace .bulkFilterPanel .bulkSearchLine svg { width: 17px !important; height: 17px !important; flex: none; }
+@media (max-width: 760px) {
+  .bartarWorkspace .topbar :is(.commandTrigger, .profileChip) > span { display: none !important; }
+  .bartarWorkspace .topbar :is(.commandTrigger, .profileChip) { padding: 0 7px !important; }
+  .bartarWorkspace .bulkFilterPanel .bulkSearchLine { grid-template-columns: minmax(0, 1fr) auto; }
+  .bartarWorkspace .bulkFilterPanel .bulkSearch { grid-column: 1 / -1; }
+  .bartarWorkspace .sellerFinanceStats > div { min-height: 70px !important; padding: 10px !important; }
+}

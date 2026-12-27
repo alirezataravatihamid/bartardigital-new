@@ -1,0 +1,110 @@
+/* Bartar Digital Admin UI v14 — production design tokens */
+:root {
+  --bd-blue: #2f6fb6;
+  --bd-blue-strong: #1f5798;
+  --bd-blue-soft: #eef5fc;
+  --bd-orange: #f58220;
+  --bd-orange-strong: #d8660f;
+  --bd-orange-soft: #fff4e9;
+  --bd-green: #137a55;
+  --bd-red: #c43f50;
+  --bd-amber: #a96811;
+  --bd-ink: #17212b;
+  --bd-text: #344054;
+  --bd-muted: #667085;
+  --bd-subtle: #98a2b3;
+  --bd-line: #e4e7ec;
+  --bd-line-strong: #cfd5dd;
+  --bd-soft: #f5f7f9;
+  --bd-surface: #fff;
+  --bd-sidebar: #182331;
+  --bd-sidebar-hover: #223147;
+  --bd-sidebar-active: #293c56;
+  --bd-radius-xs: 8px;
+  --bd-radius-sm: 10px;
+  --bd-radius: 14px;
+  --bd-radius-lg: 18px;
+  --bd-shadow-sm: 0 1px 2px rgba(16,24,40,.035), 0 2px 8px rgba(16,24,40,.035);
+  --bd-shadow-md: 0 16px 40px rgba(16,24,40,.10);
+  --bd-shadow-focus: 0 0 0 3px rgba(47,111,182,.12);
+  --bd-sidebar-width: 264px;
+  --bd-topbar-height: 68px;
+  --bd-control-height: 44px;
+  --bd-font-xs: 12.5px;
+  --bd-font-sm: 13px;
+  --bd-font: 14px;
+  --bd-font-md: 15px;
+  --bd-font-lg: 18px;
+  --bd-font-xl: 24px;
+  --bd-space-1: 4px;
+  --bd-space-2: 8px;
+  --bd-space-3: 12px;
+  --bd-space-4: 16px;
+  --bd-space-5: 20px;
+  --bd-space-6: 24px;
+}
+
+* { box-sizing: border-box; }
+html { min-height: 100%; background: var(--bd-soft) !important; }
+body,
+button,
+input,
+textarea,
+select { font-family: "Segoe UI", Tahoma, Arial, sans-serif !important; }
+body {
+  margin: 0 !important;
+  min-height: 100vh;
+  background: var(--bd-soft) !important;
+  color: var(--bd-ink) !important;
+  font-size: var(--bd-font) !important;
+  line-height: 1.72 !important;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+button,
+a,
+input,
+select,
+textarea { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .62; }
+button,
+a,
+input,
+textarea,
+select { transition: border-color .16s ease, background-color .16s ease, color .16s ease, box-shadow .16s ease, opacity .16s ease, transform .16s ease !important; }
+:where(button,a,input,textarea,select,[tabindex]):focus-visible {
+  outline: 2px solid var(--bd-blue) !important;
+  outline-offset: 2px !important;
+}
+input:focus,
+textarea:focus,
+select:focus { outline: none !important; border-color: #8caed4 !important; box-shadow: var(--bd-shadow-focus) !important; }
+::selection { color: #fff; background: var(--bd-blue); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+
+/* Compatibility aliases — safe defaults for legacy components still mounted in V14. */
+:root {
+  --text: var(--bd-text);
+  --soft: var(--bd-soft);
+  --border: var(--bd-line);
+  --card: var(--bd-surface);
+  --panel: var(--bd-surface);
+  --panel-strong: #f8fafc;
+  --shadow: var(--bd-shadow-sm);
+  --shadow-card: var(--bd-shadow-sm);
+  --preview-primary: var(--bd-blue);
+  --preview-secondary: var(--bd-orange);
+  --preview-success: var(--bd-green);
+  --preview-dark: var(--bd-ink);
+  --preview-text: var(--bd-text);
+  --preview-bg: var(--bd-soft);
+  --preview-surface: var(--bd-surface);
+  --preview-border: var(--bd-line);
+  --preview-card-radius: var(--bd-radius);
+  --preview-button-radius: var(--bd-radius-sm);
+}

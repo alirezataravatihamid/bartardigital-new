@@ -1,0 +1,828 @@
+[
+  {
+    "id": 132201,
+    "name": "گوشی موبایل شیائومی مدل Poco C95 Pro حافظه ۲۵۶ گیگابایت با رم ۸ گیگابایت",
+    "slug": "poco-c95-pro-256-8gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "پوکو سی ۵۹ پرو | Poco C95 Pro 256/8GB دوربین اصلی: 50Mp | دوربین سلفی: 8Mp | اندازه صفحه نمایش: 6.9nch | باتری: 7500mAh",
+    "images": [
+      "/theme/img/preview-products/132201-0.webp",
+      "/theme/img/preview-products/132201-1.webp",
+      "/theme/img/preview-products/132201-2.webp"
+    ],
+    "price": 77499000,
+    "regular": 77499000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 132090,
+    "name": "گوشی موبایل تی سی اچ مدل One Pro 4G حافظه ۱۲۸ گیگابایت با رم ۶ گیگابایت",
+    "slug": "tch-one-pro-128-6gb",
+    "category": "mobile",
+    "brand": {
+      "id": 10335,
+      "name": "تی سی اچ",
+      "slug": "tch",
+      "link": "https://bartardigital.com/product_brand/tch/"
+    },
+    "description": "تی سی اچ وان پرو | TCH One Pro 128/6GB دوربین اصلی: 50Mp | دوربین سلفی: 5Mp | اندازه صفحه نمایش: 6.74inch | باتری: 5000mAh",
+    "images": [
+      "/theme/img/preview-products/132090-0.webp",
+      "/theme/img/preview-products/132090-1.webp",
+      "/theme/img/preview-products/132090-2.webp"
+    ],
+    "price": 39799000,
+    "regular": 41400000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 131379,
+    "name": "گوشی موبایل موتورولا مدل Moto G06 Power حافظه ۲۵۶ گیگابایت با رم ۴ گیگابایت",
+    "slug": "moto-g06-power-256-4gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8192,
+      "name": "موتورولا",
+      "slug": "motorola",
+      "link": "https://bartardigital.com/product_brand/motorola/"
+    },
+    "description": "موتو جی ۰۶ پاور | Motorola Moto G06 Power 256/4GB دوربین اصلی: 50Mp | دوربین سلفی: 8Mp | اندازه صفحه نمایش: 6.88inch | باتری: 7000mAh",
+    "images": [
+      "/theme/img/preview-products/131379-0.webp",
+      "/theme/img/preview-products/131379-1.webp",
+      "/theme/img/preview-products/131379-2.webp"
+    ],
+    "price": 57799000,
+    "regular": 57799000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 131076,
+    "name": "گوشی موبایل کامتل مدل Tivo Lite حافظه ۱۲۸ گیگابایت و رم ۶ گیگابایت",
+    "slug": "comtel-tivo-lite-128-6gb",
+    "category": "mobile",
+    "brand": null,
+    "description": "کامتل تیوو لایت | Comtel TIVO LITE 128/6GB دوربین اصلی: 50Mp | دوربین سلفی: 8Mp | اندازه صفحه نمایش: 6.75inch | باتری: 5000mAh",
+    "images": [
+      "/theme/img/preview-products/131076-0.webp",
+      "/theme/img/preview-products/131076-1.webp",
+      "/theme/img/preview-products/131076-2.webp"
+    ],
+    "price": 39089000,
+    "regular": 39089000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 130897,
+    "name": "گوشی موبایل سامسونگ مدل Galaxy A08 4G حافظه ۱۲۸ گیگابایت با رم ۶ گیگابایت",
+    "slug": "galaxy-a08-4g-128-6gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8189,
+      "name": "سامسونگ",
+      "slug": "samsung",
+      "link": "https://bartardigital.com/product_brand/samsung/"
+    },
+    "description": "گلکسی آ۰۸ | Galaxy A08 4G 128/6GB دوربین اصلی: 50Mp | دوربین سلفی: 8Mp | اندازه صفحه نمایش: 6.7inch | باتری: 6000mAh",
+    "images": [
+      "/theme/img/preview-products/130897-0.webp",
+      "/theme/img/preview-products/130897-1.webp",
+      "/theme/img/preview-products/130897-2.webp"
+    ],
+    "price": 71999000,
+    "regular": 71999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 131298,
+    "name": "گوشی موبایل سامسونگ مدل Galaxy A08 4G حافظه ۱۲۸ گیگابایت با رم ۴ گیگابایت",
+    "slug": "galaxy-a08-4g-128-4gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8189,
+      "name": "سامسونگ",
+      "slug": "samsung",
+      "link": "https://bartardigital.com/product_brand/samsung/"
+    },
+    "description": "Galaxy A08 4G 128/4GB دوربین اصلی: 50Mp | دوربین سلفی: 8Mp | اندازه صفحه نمایش: 6.7inch | باتری: 6000mAh",
+    "images": [
+      "/theme/img/preview-products/131298-0.webp",
+      "/theme/img/preview-products/131298-1.webp",
+      "/theme/img/preview-products/131298-2.webp"
+    ],
+    "price": 58999000,
+    "regular": 58999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 132614,
+    "name": "گوشی موبایل شیائومی مدل Redmi 15 4G حافظه ۱۲۸ گیگابایت با رم ۶ گیگابایت",
+    "slug": "redmi-15-4g-128-6gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "Redmi 15 4G 128/6GB دوربین اصلی: 50Mp | دوربین سلفی: 8Mp | اندازه صفحه نمایش: 6.9inch | باتری: 7000mAh",
+    "images": [
+      "/theme/img/preview-products/132614-0.webp",
+      "/theme/img/preview-products/132614-1.webp",
+      "/theme/img/preview-products/132614-2.webp"
+    ],
+    "price": 61199000,
+    "regular": 61199000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 128997,
+    "name": "گوشی موبایل شیائومی مدل Redmi Note 17 Pro Max حافظه ۲۵۶ گیگابایت با رم ۸ گیگابایت",
+    "slug": "redmi-note-17-pro-max-256-8gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "ردمی نوت ۱۷ پرو مکس | Redmi Note 17 Pro Max 256/8GB دوربین اصلی: 50Mp | دوربین سلفی: 32Mp | اندازه صفحه نمایش: 6.83inch | باتری: 9210mAh",
+    "images": [
+      "/theme/img/preview-products/128997-0.webp",
+      "/theme/img/preview-products/128997-1.webp",
+      "/theme/img/preview-products/128997-2.webp"
+    ],
+    "price": 155999000,
+    "regular": 155999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 128989,
+    "name": "گوشی موبایل شیائومی مدل Redmi Note 17 4G حافظه ۲۵۶ گیگابایت با رم ۸ گیگابایت",
+    "slug": "redmi-note-17-4g-256-8gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "ردمی نوت ۱۷ | Redmi Note 17 4G 256/8GB دوربین اصلی: 50Mp | دوربین سلفی: 16Mp | اندازه صفحه نمایش: 6.99inch | باتری: 7700mAh",
+    "images": [
+      "/theme/img/preview-products/128989-0.webp",
+      "/theme/img/preview-products/128989-1.webp",
+      "/theme/img/preview-products/128989-2.webp"
+    ],
+    "price": 91399000,
+    "regular": 91399000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 127300,
+    "name": "گوشی موبایل آنر مدل X8d 4G حافظه ۲۵۶ گیگابایت با رم ۸ گیگابایت",
+    "slug": "honor-x8d-256-8gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8188,
+      "name": "آنر",
+      "slug": "honor",
+      "link": "https://bartardigital.com/product_brand/honor/"
+    },
+    "description": "Honor X8d 256/8GB دوربین اصلی: 108Mp | دوربین سلفی: 16Mp | اندازه صفحه نمایش: 6.77inch | باتری: 7000mAh",
+    "images": [
+      "/theme/img/preview-products/127300-0.webp",
+      "/theme/img/preview-products/127300-1.webp",
+      "/theme/img/preview-products/127300-2.webp"
+    ],
+    "price": 106499000,
+    "regular": 106499000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 112275,
+    "name": "تبلت شیائومی مدل Redmi Pad 2 حافظه ۲۵۶ گیگابایت با رم ۸ گیگابایت",
+    "slug": "redmi-pad-2-256-8gb",
+    "category": "tablet",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "Redmi Pad 2 256/8GB دوربین اصلی: 8Mp | دوربین سلفی: 5Mp | اندازه صفحه نمایش: 11inch | باتری: 9000mAh",
+    "images": [
+      "/theme/img/preview-products/112275-0.webp",
+      "/theme/img/preview-products/112275-1.webp",
+      "/theme/img/preview-products/112275-2.webp"
+    ],
+    "price": 69999000,
+    "regular": 69999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 80486,
+    "name": "تبلت اپل مدل iPad Mini 2021",
+    "slug": "apple-ipad-mini-2021",
+    "category": "tablet",
+    "brand": {
+      "id": 8194,
+      "name": "اپل",
+      "slug": "apple",
+      "link": "https://bartardigital.com/product_brand/apple/"
+    },
+    "description": "Apple iPad Mini 2021 (6th generation) Tablet دوربین اصلی: 12Mp | دوربین سلفی: 12Mp | اندازه صفحه نمایش: 8.3inch باتری: 19.3Wh | حافظه رم: 4GB | حافظه داخلی: 64GB و 256GB",
+    "images": [
+      "/theme/img/preview-products/80486-0.jpg",
+      "/theme/img/preview-products/80486-1.jpg",
+      "/theme/img/preview-products/80486-2.jpg"
+    ],
+    "price": 0,
+    "regular": 0,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 128161,
+    "name": "ساعت هوشمند های فیوچر مدل FutureGo Pro",
+    "slug": "hifuture-futurego-pro-smartwatch",
+    "category": "smart-watch",
+    "brand": {
+      "id": 11215,
+      "name": "های فیوچر",
+      "slug": "hifuture",
+      "link": "https://bartardigital.com/product_brand/hifuture/"
+    },
+    "description": "HiFuture FutureGo PRO Smartwatch",
+    "images": [
+      "/theme/img/preview-products/128161-0.webp",
+      "/theme/img/preview-products/128161-1.webp",
+      "/theme/img/preview-products/128161-2.webp"
+    ],
+    "price": 7899000,
+    "regular": 7899000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 128160,
+    "name": "ساعت هوشمند های فیوچر مدل Aura",
+    "slug": "hifuture-aura",
+    "category": "smart-watch",
+    "brand": {
+      "id": 11215,
+      "name": "های فیوچر",
+      "slug": "hifuture",
+      "link": "https://bartardigital.com/product_brand/hifuture/"
+    },
+    "description": "HiFuture Aura Smartwatch",
+    "images": [
+      "/theme/img/preview-products/128160-0.webp",
+      "/theme/img/preview-products/128160-1.webp",
+      "/theme/img/preview-products/128160-2.webp"
+    ],
+    "price": 9499000,
+    "regular": 9499000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 128214,
+    "name": "ساعت هوشمند گلوریمی مدل GC Slim",
+    "slug": "glorimi-gc-slim-smart-watch",
+    "category": "smart-watch",
+    "brand": null,
+    "description": "Glorimi GC Slim Smart Watch",
+    "images": [
+      "/theme/img/preview-products/128214-0.webp",
+      "/theme/img/preview-products/128214-1.webp",
+      "/theme/img/preview-products/128214-2.webp"
+    ],
+    "price": 8899000,
+    "regular": 8899000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 128154,
+    "name": "ساعت هوشمند های فیوچر مدل Aurora",
+    "slug": "hifuture-aurora",
+    "category": "smart-watch",
+    "brand": {
+      "id": 11215,
+      "name": "های فیوچر",
+      "slug": "hifuture",
+      "link": "https://bartardigital.com/product_brand/hifuture/"
+    },
+    "description": "HiFuture Aurora Smartwatch",
+    "images": [
+      "/theme/img/preview-products/128154-0.webp",
+      "/theme/img/preview-products/128154-1.webp",
+      "/theme/img/preview-products/128154-2.webp"
+    ],
+    "price": 6999000,
+    "regular": 6999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 130629,
+    "name": "تلویزیون شیائومی ۵۰ اینچ هوشمند مدل TV A 50 2026",
+    "slug": "xiaomi-tv-a-50-2026",
+    "category": "television",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "Xiaomi TV A 50 2026",
+    "images": [
+      "/theme/img/preview-products/130629-0.webp",
+      "/theme/img/preview-products/130629-1.webp",
+      "/theme/img/preview-products/130629-2.webp"
+    ],
+    "price": 109999000,
+    "regular": 109999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 130239,
+    "name": "تلویزیون شیائومی ۵۵ اینچ هوشمند Mini LED مدل TV S 55 2026",
+    "slug": "xiaomi-55-inch-tv-s-mini-led-2026",
+    "category": "television",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "Xiaomi 55 Inch TV S Mini LED 2026",
+    "images": [
+      "/theme/img/preview-products/130239-0.webp",
+      "/theme/img/preview-products/130239-1.webp",
+      "/theme/img/preview-products/130239-2.webp"
+    ],
+    "price": 155499000,
+    "regular": 155499000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 126394,
+    "name": "تلویزیون جی پلاس ۶۵ اینچ هوشمند LED 4K مدل GTV-65SU788N",
+    "slug": "gplus-65-inch-smart-led-4k-gtv-65su788n-tv",
+    "category": "television",
+    "brand": {
+      "id": 8198,
+      "name": "جی پلاس",
+      "slug": "gplus",
+      "link": "https://bartardigital.com/product_brand/gplus/"
+    },
+    "description": "GPlus 65 Inch Smart LED 4K GTV-65SU788N TV",
+    "images": [
+      "/theme/img/preview-products/126394-0.webp",
+      "/theme/img/preview-products/126394-1.webp",
+      "/theme/img/preview-products/126394-2.webp"
+    ],
+    "price": 159999000,
+    "regular": 165000000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 128363,
+    "name": "لپ تاپ ۱۵٫۶ اینچی اچ‌ پی مدل HP 15-FC0124NIA AMD Ryzen 3 8GB 512GB SSD",
+    "slug": "hp-15-fc0124nia-amd-ryzen-3-8gb-512gb-ssd",
+    "category": "laptop",
+    "brand": {
+      "id": 9791,
+      "name": "اچ پی",
+      "slug": "hp",
+      "link": "https://bartardigital.com/product_brand/hp/"
+    },
+    "description": "HP 15-FC0124NIA AMD Ryzen 3 8GB 512GB SSD Laptop پردازنده: AMD Ryzen 3 | نسل پردازنده: ۷ | اندازه صفحه نمایش: 15.6inch | پردازنده گرافیکی: AMD Radeon",
+    "images": [
+      "/theme/img/preview-products/128363-0.webp",
+      "/theme/img/preview-products/128363-1.webp",
+      "/theme/img/preview-products/128363-2.webp"
+    ],
+    "price": 135999000,
+    "regular": 135999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 127985,
+    "name": "لپ تاپ ۱۵٫۶ اینچی دل مدل Latitude 5591 Core i5-8400H 8GB 256GB SSD – استوک",
+    "slug": "dell-latitude-5591-core-i5-8400h-8gb-256gb-ssd",
+    "category": "laptop",
+    "brand": null,
+    "description": "Dell Latitude 5591 Core i5-8400H 8GB 256GB SSD پردازنده: Intel Core i5 | نسل پردازنده: ۸ | اندازه صفحه نمایش: 15.6inch | پردازنده گرافیکی: Intel HD Graphics 630",
+    "images": [
+      "/theme/img/preview-products/127985-0.webp",
+      "/theme/img/preview-products/127985-1.webp",
+      "/theme/img/preview-products/127985-2.webp"
+    ],
+    "price": 76399000,
+    "regular": 76399000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 125230,
+    "name": "لپ تاپ ۱۳ اینچی اپل مدل MacBook Neo A18 Pro 2026 8GB 256GB SSD",
+    "slug": "macbook-neo-a18-pro-2026-8gb-256gb-ssd-laptop",
+    "category": "laptop",
+    "brand": {
+      "id": 8194,
+      "name": "اپل",
+      "slug": "apple",
+      "link": "https://bartardigital.com/product_brand/apple/"
+    },
+    "description": "MacBook Neo A18 Pro 2026 8GB 256GB SSD Laptop پردازنده: A18 Pro | اندازه صفحه نمایش: 13inch | پردازنده گرافیکی: Apple GPU",
+    "images": [
+      "/theme/img/preview-products/125230-0.webp",
+      "/theme/img/preview-products/125230-1.webp",
+      "/theme/img/preview-products/125230-2.webp"
+    ],
+    "price": 222499000,
+    "regular": 222499000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 127494,
+    "name": "کنسول بازی نینتندو مدل Switch 2",
+    "slug": "nintendo-switch-2",
+    "category": "gaming",
+    "brand": {
+      "id": 11089,
+      "name": "نینتندو",
+      "slug": "nintendo",
+      "link": "https://bartardigital.com/product_brand/nintendo/"
+    },
+    "description": "نینتندو سویچ ۲ | Nintendo Switch 2",
+    "images": [
+      "/theme/img/preview-products/127494-0.webp",
+      "/theme/img/preview-products/127494-1.webp",
+      "/theme/img/preview-products/127494-2.webp"
+    ],
+    "price": 149999000,
+    "regular": 149999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 126853,
+    "name": "دسته بازی پلی استیشن ۵ مدل DualSense رنگ Gray Camouflage",
+    "slug": "ps5-dualsense-wireless-controller-gray-camouflage",
+    "category": "gaming",
+    "brand": {
+      "id": 8213,
+      "name": "سونی",
+      "slug": "sony",
+      "link": "https://bartardigital.com/product_brand/sony/"
+    },
+    "description": "PS5 DualSense Wireless Controller Gray Camouflage",
+    "images": [
+      "/theme/img/preview-products/126853-0.webp",
+      "/theme/img/preview-products/126853-1.webp",
+      "/theme/img/preview-products/126853-2.webp"
+    ],
+    "price": 17899000,
+    "regular": 17899000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 120438,
+    "name": "دسته بازی پلی استیشن ۵ مدل DualSense نسخه محدود Monster Hunter Wilds",
+    "slug": "ps5-dualsense-monster-hunter-wilds-limited-edition-wireless-controller",
+    "category": "gaming",
+    "brand": {
+      "id": 8213,
+      "name": "سونی",
+      "slug": "sony",
+      "link": "https://bartardigital.com/product_brand/sony/"
+    },
+    "description": "PS5 DualSense Monster Hunter Wilds Limited Edition Wireless Controller",
+    "images": [
+      "/theme/img/preview-products/120438-0.webp",
+      "/theme/img/preview-products/120438-1.webp",
+      "/theme/img/preview-products/120438-2.webp"
+    ],
+    "price": 13199000,
+    "regular": 13199000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 120430,
+    "name": "دسته بازی پلی استیشن ۵ مدل DualSense نسخه محدود FINAL FANTASY XVI",
+    "slug": "ps5-dualsense-final-fantasy-xvi-limited-edition-wireless-controller",
+    "category": "gaming",
+    "brand": {
+      "id": 8213,
+      "name": "سونی",
+      "slug": "sony",
+      "link": "https://bartardigital.com/product_brand/sony/"
+    },
+    "description": "PS5 DualSense FINAL FANTASY XVI Limited Edition Wireless Controller",
+    "images": [
+      "/theme/img/preview-products/120430-0.webp",
+      "/theme/img/preview-products/120430-1.webp",
+      "/theme/img/preview-products/120430-2.webp"
+    ],
+    "price": 13199000,
+    "regular": 13199000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 132094,
+    "name": "پاور بانک انرجایزر مدل QE20008PQ ظرفیت ۲۰۰۰۰ میلی‌آمپر",
+    "slug": "energizer-qe20008pq-20000mah-power-bank",
+    "category": "accessories",
+    "brand": null,
+    "description": "Energizer QE20008PQ 20000mAh Power Bank",
+    "images": [
+      "/theme/img/preview-products/132094-0.webp",
+      "/theme/img/preview-products/132094-1.webp",
+      "/theme/img/preview-products/132094-2.webp"
+    ],
+    "price": 4899000,
+    "regular": 4899000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 131181,
+    "name": "پایه نگهدارنده گوشی پرووان مدل PHL1150",
+    "slug": "proone-phone-holder-phl1150",
+    "category": "accessories",
+    "brand": null,
+    "description": "ProOne phone holder PHL1150",
+    "images": [
+      "/theme/img/preview-products/131181-0.webp",
+      "/theme/img/preview-products/131181-1.webp",
+      "/theme/img/preview-products/131181-2.webp"
+    ],
+    "price": 1899000,
+    "regular": 1899000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 132107,
+    "name": "پاوربانک کیو سی وای مدل PBW10A ظرفیت ۱۰۰۰۰ میلی‌آمپر",
+    "slug": "qcy-pbw10a-10000mah-power-bank",
+    "category": "accessories",
+    "brand": {
+      "id": 8502,
+      "name": "کیو سی وای",
+      "slug": "qcy",
+      "link": "https://bartardigital.com/product_brand/qcy/"
+    },
+    "description": "QCY PBW10A 10000mAh Power Bank",
+    "images": [
+      "/theme/img/preview-products/132107-0.webp"
+    ],
+    "price": 5199000,
+    "regular": 5199000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 132103,
+    "name": "پاور بانک انرجایزر مدل UE10063PQ ظرفیت ۱۰۰۰۰ میلی‌آمپر",
+    "slug": "energizer-ue10063pq-10000mah-power-bank",
+    "category": "accessories",
+    "brand": null,
+    "description": "Energizer UE10063PQ 10000mAh Power Bank",
+    "images": [
+      "/theme/img/preview-products/132103-0.webp",
+      "/theme/img/preview-products/132103-1.webp",
+      "/theme/img/preview-products/132103-2.webp"
+    ],
+    "price": 3699000,
+    "regular": 3699000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 131645,
+    "name": "پاوربانک کیو سی وای مدل PBW10C Qi2 Magnetic ظرفیت ۱۰۰۰۰ میلی آمپر",
+    "slug": "qcy-pbw10c-qi2-magnetic-power-bank-10000mah",
+    "category": "accessories",
+    "brand": {
+      "id": 8502,
+      "name": "کیو سی وای",
+      "slug": "qcy",
+      "link": "https://bartardigital.com/product_brand/qcy/"
+    },
+    "description": "QCY PBW10C Qi2 Magnetic Power Bank 10000mAh",
+    "images": [
+      "/theme/img/preview-products/131645-0.webp",
+      "/theme/img/preview-products/131645-1.webp",
+      "/theme/img/preview-products/131645-2.webp"
+    ],
+    "price": 7599000,
+    "regular": 7599000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 124072,
+    "name": "اسپیکر بلوتوثی جی بی ال مدل Flip 7",
+    "slug": "jbl-flip-7-speaker",
+    "category": "speaker",
+    "brand": {
+      "id": 8202,
+      "name": "جی بی ال",
+      "slug": "jbl",
+      "link": "https://bartardigital.com/product_brand/jbl/"
+    },
+    "description": "JBL Flip 7 Speaker",
+    "images": [
+      "/theme/img/preview-products/124072-0.webp",
+      "/theme/img/preview-products/124072-1.webp",
+      "/theme/img/preview-products/124072-2.webp"
+    ],
+    "price": 29999000,
+    "regular": 29999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 124045,
+    "name": "اسپیکر بلوتوثی جی بی ال مدل Xtreme 4",
+    "slug": "jbl-xtreme-4-speaker",
+    "category": "speaker",
+    "brand": {
+      "id": 8202,
+      "name": "جی بی ال",
+      "slug": "jbl",
+      "link": "https://bartardigital.com/product_brand/jbl/"
+    },
+    "description": "JBL Xtreme 4 Speaker",
+    "images": [
+      "/theme/img/preview-products/124045-0.webp",
+      "/theme/img/preview-products/124045-1.webp",
+      "/theme/img/preview-products/124045-2.webp"
+    ],
+    "price": 63999000,
+    "regular": 63999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 124042,
+    "name": "اسپیکر بلوتوثی جی بی ال مدل Clip 5",
+    "slug": "jbl-clip-5",
+    "category": "speaker",
+    "brand": {
+      "id": 8202,
+      "name": "جی بی ال",
+      "slug": "jbl",
+      "link": "https://bartardigital.com/product_brand/jbl/"
+    },
+    "description": "JBL Clip 5 Speaker",
+    "images": [
+      "/theme/img/preview-products/124042-0.webp",
+      "/theme/img/preview-products/124042-1.webp",
+      "/theme/img/preview-products/124042-2.webp"
+    ],
+    "price": 15099000,
+    "regular": 15099000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 120559,
+    "name": "اسپیکر بلوتوثی هارمن کاردن مدل Aura Studio 5",
+    "slug": "harman-kardon-aura-studio-5",
+    "category": "speaker",
+    "brand": {
+      "id": 8858,
+      "name": "هارمن کاردون",
+      "slug": "harman-kardon",
+      "link": "https://bartardigital.com/product_brand/harman-kardon/"
+    },
+    "description": "Harman Kardon Aura Studio 5",
+    "images": [
+      "/theme/img/preview-products/120559-0.webp",
+      "/theme/img/preview-products/120559-1.webp",
+      "/theme/img/preview-products/120559-2.webp"
+    ],
+    "price": 74999000,
+    "regular": 74999000,
+    "used": false,
+    "available": true
+  },
+  {
+    "id": 132580,
+    "name": "گوشی موبایل اپل مدل iPhone 11 JA تک سیم کارت حافظه ۱۲۸ گیگابایت – کارکرده",
+    "slug": "used-iphone-11-ja-128gb",
+    "category": "mobile",
+    "brand": {
+      "id": 8194,
+      "name": "اپل",
+      "slug": "apple",
+      "link": "https://bartardigital.com/product_brand/apple/"
+    },
+    "description": "iPhone 11 JA 128GB دوربین اصلی: 12Mp | دوربین سلفی: 12Mp | اندازه صفحه نمایش: 6.1inch | باتری: 3110mAh",
+    "images": [
+      "/theme/img/preview-products/132580-0.webp",
+      "/theme/img/preview-products/132580-1.webp",
+      "/theme/img/preview-products/132580-2.webp"
+    ],
+    "price": 70000000,
+    "regular": 70000000,
+    "used": true,
+    "available": true
+  },
+  {
+    "id": 132566,
+    "name": "گوشی موبایل سامسونگ مدل گلکسی S25 Ultra 5G حافظه ۲۵۶ گیگابایت با رم ۱۲ گیگابایت – کارکرده",
+    "slug": "used-s25-ultra-5g-256-12gb-2",
+    "category": "mobile",
+    "brand": {
+      "id": 8189,
+      "name": "سامسونگ",
+      "slug": "samsung",
+      "link": "https://bartardigital.com/product_brand/samsung/"
+    },
+    "description": "Galaxy S25 Ultra 5G 256/12GB دوربین اصلی: 200Mp | دوربین سلفی: 12Mp | اندازه صفحه نمایش: 6.9inch | باتری: 5000mAh",
+    "images": [
+      "/theme/img/preview-products/132566-0.webp",
+      "/theme/img/preview-products/132566-1.webp",
+      "/theme/img/preview-products/132566-2.webp"
+    ],
+    "price": 354999000,
+    "regular": 354999000,
+    "used": true,
+    "available": true
+  },
+  {
+    "id": 132289,
+    "name": "گوشی موبایل شیائومی مدل Redmi Note 13 Pro 4G حافظه ۲۵۶ گیگابایت با رم ۸ گیگابایت – کارکرده",
+    "slug": "used-redmi-note-13-pro-4g-256-8gb-3",
+    "category": "mobile",
+    "brand": {
+      "id": 8190,
+      "name": "شیائومی",
+      "slug": "xiaomi",
+      "link": "https://bartardigital.com/product_brand/xiaomi/"
+    },
+    "description": "Redmi Note 13 Pro 4G 256/8GB دوربین اصلی: 200Mp | دوربین سلفی: 16Mp | اندازه صفحه نمایش: 6.67inch | باتری: 5000mAh",
+    "images": [
+      "/theme/img/preview-products/132289-0.webp",
+      "/theme/img/preview-products/132289-1.webp",
+      "/theme/img/preview-products/132289-2.webp"
+    ],
+    "price": 79999000,
+    "regular": 79999000,
+    "used": true,
+    "available": true
+  },
+  {
+    "id": 114339,
+    "name": "کنسول بازی سونی مدل PlayStation 5 Slim – در حد نو",
+    "slug": "sony-playstation-5-slim-used",
+    "category": "gaming",
+    "brand": {
+      "id": 8213,
+      "name": "سونی",
+      "slug": "sony",
+      "link": "https://bartardigital.com/product_brand/sony/"
+    },
+    "description": "پلی استیشن ۵ اسلیم استاندارد | PS5 Slim Standard",
+    "images": [
+      "/theme/img/preview-products/114339-0.webp",
+      "/theme/img/preview-products/114339-1.webp",
+      "/theme/img/preview-products/114339-2.webp"
+    ],
+    "price": 225399000,
+    "regular": 225399000,
+    "used": true,
+    "available": true
+  }
+]

@@ -1,0 +1,12 @@
+BartarDigital V16 Hotfix
+
+Fixed:
+- Missing Laravel config/view.php causing optimize:clear View path error
+- Added required storage/framework directories
+- Prevents false cache/Redis installation failures caused by missing Laravel view configuration
+
+After replacing:
+1. cd bartardigital-api
+2. php artisan key:generate
+3. php artisan optimize:clear
+4. run INSTALL-FIRST-TIME-WINDOWS.bat

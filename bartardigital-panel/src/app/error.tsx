@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({reset}:{error:Error & {digest?:string};reset:()=>void}){return <div className="panelErrorState"><svg width="120" height="90" viewBox="0 0 120 90" aria-hidden="true"><circle cx="60" cy="45" r="30"/><path d="M60 28v22M60 61h.01"/></svg><small>خطا</small><h1>عملیات پنل متوقف شد</h1><p>اطلاعات ثبت‌شده از بین نرفته است. دوباره تلاش کنید.</p><button type="button" className="primary" onClick={reset}>تلاش دوباره</button></div>}

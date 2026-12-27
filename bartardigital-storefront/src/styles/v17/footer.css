@@ -1,0 +1,344 @@
+/* ---------- BartarDigital footer ---------- */
+.btFooter.originalBartarFooter {
+  margin-top: 46px !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  background: #fff !important;
+  color: #4b5159 !important;
+}
+
+/* The real footer opens with a full-width blue contact band. */
+.originalBartarFooter .bartarContactStrip {
+  border: 0 !important;
+  background: #2878c7 !important;
+  color: #fff !important;
+}
+
+.originalBartarFooter .bartarContactStrip > .container {
+  min-height: 64px !important;
+  display: grid !important;
+  grid-template-columns: minmax(215px, 1fr) minmax(0, 2.15fr) minmax(120px, .7fr) !important;
+  align-items: center !important;
+  gap: 22px !important;
+}
+
+.originalBartarFooter .bartarContactStrip strong {
+  color: #fff !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+}
+
+.originalBartarFooter .bartarPhones {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 30px !important;
+}
+
+.originalBartarFooter .bartarPhones span,
+.originalBartarFooter .bartarPhones a,
+.originalBartarFooter .bartarContactStrip > .container > a {
+  color: #fff !important;
+  font-size: 11px !important;
+}
+
+.originalBartarFooter .bartarPhones a,
+.originalBartarFooter .bartarContactStrip > .container > a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  font-weight: 800 !important;
+}
+
+.originalBartarFooter .bartarPhones svg,
+.originalBartarFooter .bartarContactStrip > .container > a svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+/* Trust copy and badges share one compact, wide row on desktop. */
+.originalBartarFooter .bartarFooterTrust {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.6fr) minmax(310px, .7fr) !important;
+  align-items: start !important;
+  gap: 45px !important;
+  padding-block: 38px 28px !important;
+}
+
+.originalBartarFooter .bartarFooterStory h3,
+.originalBartarFooter .bartarFooterNamads h3 {
+  margin: 0 0 12px !important;
+  color: #303b49 !important;
+  font-size: 18px !important;
+  font-weight: 800 !important;
+}
+
+.originalBartarFooter .bartarFooterStory p {
+  max-width: 840px !important;
+  margin: 0 0 16px !important;
+  color: #59616c !important;
+  font-size: 11px !important;
+  line-height: 2.15 !important;
+  text-align: justify !important;
+}
+
+.originalBartarFooter .bartarFooterStory h4 {
+  margin: 18px 0 10px !important;
+  color: #3d4652 !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+}
+
+.originalBartarFooter .bartarFooterSocials {
+  display: flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+}
+
+.originalBartarFooter .bartarFooterSocials > a {
+  width: 42px !important;
+  height: 42px !important;
+  overflow: hidden !important;
+  border: 1px solid #e1e6ec !important;
+  border-radius: 9px !important;
+  background: #fff !important;
+}
+
+.originalBartarFooter .bartarFooterSocials .smartImage,
+.originalBartarFooter .bartarFooterSocials img {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.originalBartarFooter .bartarFooterSocials img { object-fit: cover !important; }
+
+.originalBartarFooter .bartarFooterNamads > div {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.originalBartarFooter .bartarFooterNamads span {
+  width: 86px !important;
+  height: 94px !important;
+  display: grid !important;
+  place-items: center !important;
+  overflow: hidden !important;
+  padding: 6px !important;
+  border: 1px solid #e4e8ed !important;
+  border-radius: 8px !important;
+  background: #fff !important;
+}
+
+.originalBartarFooter .bartarFooterNamads .smartImage,
+.originalBartarFooter .bartarFooterNamads img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+/* Link columns use the same quiet grey band as the reference. */
+.originalBartarFooter .bartarFooterLinks {
+  border-top: 1px solid #e4e5e7 !important;
+  border-bottom: 1px solid #e4e5e7 !important;
+  background: #ededed !important;
+}
+
+.originalBartarFooter .bartarFooterLinks > .container {
+  display: grid !important;
+  grid-template-columns: 1fr 1.35fr 1.35fr 2fr !important;
+  gap: 28px !important;
+  padding-block: 26px 30px !important;
+}
+
+.originalBartarFooter .bartarFooterLinks h4 {
+  margin: 0 0 12px !important;
+  color: #363b42 !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+}
+
+.originalBartarFooter .bartarFooterLinks ul {
+  display: grid !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+.originalBartarFooter .bartarFooterLinks section:last-child ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  column-gap: 24px !important;
+}
+
+.originalBartarFooter .bartarFooterLinks li { min-width: 0 !important; }
+
+.originalBartarFooter .bartarFooterLinks a {
+  color: #686f77 !important;
+  font-size: 11px !important;
+  line-height: 1.8 !important;
+}
+
+.originalBartarFooter .bartarFooterLinks a:hover { color: #2878c7 !important; }
+
+/* Final copyright strip. */
+.originalBartarFooter .bartarFooterBottom { background: #4d4b4c !important; }
+
+.originalBartarFooter .bartarFooterBottom > .container {
+  min-height: 76px !important;
+  display: grid !important;
+  grid-template-columns: 140px minmax(0, 1fr) 42px !important;
+  align-items: center !important;
+  gap: 25px !important;
+}
+
+.originalBartarFooter .bartarFooterBottom img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 126px !important;
+  opacity: .62 !important;
+  object-fit: contain !important;
+}
+
+.originalBartarFooter .bartarFooterBottom .smartImage {
+  display: block !important;
+  width: 126px !important;
+  height: 48px !important;
+}
+
+.originalBartarFooter .bartarFooterBottom p {
+  margin: 0 !important;
+  color: #e5e5e5 !important;
+  font-size: 10px !important;
+  line-height: 2 !important;
+  text-align: center !important;
+}
+
+.originalBartarFooter .bartarFooterBottom > .container > a {
+  width: 38px !important;
+  height: 38px !important;
+  display: grid !important;
+  place-items: center !important;
+  border: 1px solid rgba(255,255,255,.18) !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+  background: rgba(255,255,255,.1) !important;
+}
+
+.originalBartarFooter .bartarFooterBottom > .container > a svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+@media (max-width: 900px) {
+  .originalBartarFooter .bartarContactStrip > .container {
+    grid-template-columns: 1fr !important;
+    justify-items: center !important;
+    gap: 8px !important;
+    padding-block: 15px !important;
+    text-align: center !important;
+  }
+
+  .originalBartarFooter .bartarPhones {
+    flex-wrap: wrap !important;
+    gap: 8px 20px !important;
+  }
+
+  .originalBartarFooter .bartarFooterTrust {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+    padding-block: 30px 26px !important;
+  }
+
+  .originalBartarFooter .bartarFooterLinks > .container {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 24px 20px !important;
+  }
+
+  .originalBartarFooter .bartarFooterBottom > .container {
+    min-height: 84px !important;
+    gap: 12px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .btFooter.originalBartarFooter { margin-top: 28px !important; }
+
+  .originalBartarFooter .bartarContactStrip strong { font-size: 12px !important; }
+
+  .originalBartarFooter .bartarPhones {
+    display: grid !important;
+    gap: 5px !important;
+  }
+
+  .originalBartarFooter .bartarFooterTrust {
+    width: calc(100% - 20px) !important;
+    padding-block: 26px 22px !important;
+  }
+
+  .originalBartarFooter .bartarFooterStory h3,
+  .originalBartarFooter .bartarFooterNamads h3 { font-size: 16px !important; }
+
+  .originalBartarFooter .bartarFooterStory p {
+    display: -webkit-box !important;
+    -webkit-line-clamp: 5 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+    font-size: 11px !important;
+    line-height: 2 !important;
+  }
+
+  .originalBartarFooter .bartarFooterStory h4 { font-size: 13px !important; }
+
+  .originalBartarFooter .bartarFooterNamads > div {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+  }
+
+  .originalBartarFooter .bartarFooterNamads span {
+    width: auto !important;
+    height: auto !important;
+    min-height: 64px !important;
+    padding: 5px !important;
+  }
+
+  .originalBartarFooter .bartarFooterLinks > .container {
+    grid-template-columns: 1fr !important;
+    gap: 22px !important;
+    padding-block: 22px 26px !important;
+  }
+
+  .originalBartarFooter .bartarFooterLinks section:last-child ul {
+    grid-template-columns: 1fr !important;
+  }
+
+  .originalBartarFooter .bartarFooterLinks h4 { font-size: 13px !important; }
+
+  .originalBartarFooter .bartarFooterBottom > .container {
+    grid-template-columns: 1fr !important;
+    min-height: 0 !important;
+    padding-block: 16px !important;
+    text-align: center !important;
+  }
+
+  .originalBartarFooter .bartarFooterBottom .smartImage { margin-inline: auto !important; }
+  .originalBartarFooter .bartarFooterBottom > .container > a { display: none !important; }
+}
+
+/* ---------- Mobile navigation ---------- */
+.btMobileBottomNav {
+  border-top: 1px solid #e3e8ee !important;
+  background: rgba(255,255,255,.97) !important;
+  box-shadow: 0 -8px 24px rgba(20, 36, 58, .075) !important;
+  backdrop-filter: blur(16px);
+}
+
+.btMobileBottomNav a {
+  color: #8792a3 !important;
+  font-size: 9px !important;
+}
+
+.btMobileBottomNav a.active {
+  color: var(--pro-primary) !important;
+}

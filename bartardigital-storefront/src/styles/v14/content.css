@@ -1,0 +1,97 @@
+/* V14 editorial, CMS, reviews, search and secondary public pages */
+.blogHero,
+.magazineHero,
+.reviewHero,
+.cmsPageHeader {
+  margin: 14px 0 !important;
+  padding: 18px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.blogHero h1,
+.magazineHero h1,
+.reviewHero h1,
+.cmsPageHeader h1 { margin: 0 !important; color: var(--bt-text) !important; font-size: 21px !important; line-height: 1.55 !important; }
+.blogHero p,
+.magazineHero p,
+.reviewHero p,
+.cmsPageHeader p { margin: 6px 0 0 !important; color: var(--bt-muted) !important; font-size: 13px !important; line-height: 1.9 !important; }
+.blogGrid,
+.magazineGrid,
+.reviewGrid { display: grid !important; grid-template-columns: 1fr !important; gap: 12px !important; }
+.blogCard,
+.editorialCard,
+.reviewCard {
+  overflow: hidden !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.blogImage,
+.editorialCard img { width: 100% !important; aspect-ratio: 16/9 !important; object-fit: cover !important; background: var(--bt-soft) !important; }
+.blogBody,
+.blogCardFooter,
+.reviewCard { padding: 14px !important; }
+.blogBody h2,
+.blogBody h3,
+.editorialCard h2,
+.editorialCard h3 { color: var(--bt-text) !important; font-size: 15px !important; line-height: 1.85 !important; }
+.blogByline,
+.latestStoryMeta,
+.articleMeta { color: var(--bt-muted) !important; font-size: 12.5px !important; }
+.article,
+.magazineArticle,
+.cmsPage { padding-bottom: 88px !important; }
+.articleLayout,
+.magazineArticleLayout { display: grid !important; grid-template-columns: minmax(0,1fr) !important; gap: 16px !important; }
+.articleHero,
+.articleBody,
+.magazineArticle,
+.commentsSection,
+.authorBox {
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 15px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.articleHero { overflow: hidden !important; }
+.articleIdentity { padding: 17px !important; }
+.articleIdentity h1 { margin: 5px 0 !important; color: var(--bt-text) !important; font-size: clamp(22px,5vw,30px) !important; line-height: 1.65 !important; }
+.articleCover { width: 100% !important; max-height: 540px !important; object-fit: cover !important; }
+.articleBody { padding: 18px !important; color: var(--bt-body) !important; font-size: 14px !important; line-height: 2.05 !important; }
+.articleBody h2 { margin: 30px 0 10px !important; color: var(--bt-text) !important; font-size: 20px !important; line-height: 1.7 !important; }
+.articleBody h3 { margin: 24px 0 9px !important; color: var(--bt-text) !important; font-size: 17px !important; }
+.articleBody img { max-width: 100% !important; height: auto !important; border-radius: 12px !important; }
+.articleBody a { color: var(--bt-blue-strong) !important; text-decoration: underline !important; text-decoration-thickness: 1px !important; text-underline-offset: 3px !important; }
+.authorBox,
+.commentsSection { margin-top: 14px !important; padding: 16px !important; }
+.commentForm input,
+.commentForm textarea { width: 100% !important; min-height: 44px !important; }
+.searchPanel,
+.networkOfflineCard,
+.faqPanel {
+  padding: 16px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.searchPanelHead h1,
+.searchPanelHead h2 { font-size: 18px !important; }
+.searchProductResults { display: grid !important; gap: 8px !important; }
+.searchProductResults a { min-height: 62px !important; padding: 8px !important; border-radius: 10px !important; }
+.searchResultImage { width: 52px !important; height: 52px !important; border-radius: 9px !important; object-fit: contain !important; }
+@media (min-width:700px) {
+  .blogGrid,.magazineGrid,.reviewGrid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 16px !important; }
+  .blogHero,.magazineHero,.reviewHero,.cmsPageHeader { padding: 22px !important; }
+  .blogHero h1,.magazineHero h1,.reviewHero h1,.cmsPageHeader h1 { font-size: 25px !important; }
+  .articleBody { padding: 24px !important; font-size: 14.5px !important; }
+}
+@media (min-width:1080px) {
+  .blogGrid,.magazineGrid { grid-template-columns: repeat(3,minmax(0,1fr)) !important; }
+  .reviewGrid { grid-template-columns: repeat(3,minmax(0,1fr)) !important; }
+  .articleLayout,.magazineArticleLayout { grid-template-columns: minmax(0,1fr) 290px !important; gap: 22px !important; align-items: start !important; }
+}

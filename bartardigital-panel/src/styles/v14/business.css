@@ -1,0 +1,123 @@
+/* V14 finance, reporting, inventory, campaigns and business operations */
+.accountingMainGrid,
+.accountingThree,
+.reportColumns,
+.marketingSettings,
+.promotionBuilderGrid,
+.promotionCampaignGrid,
+.warehouseLayout,
+.settlementAdminGrid,
+.sellerInventoryGrid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 14px !important;
+}
+.accountingSnapshot,
+.accountingTrend,
+.accountingProfit,
+.accountingCenter,
+.ledgerWorkbench,
+.journalComposer,
+.reportList,
+.promotionCampaignCard,
+.promotionCard,
+.warehouseCard,
+.settlementAdminCard,
+.flashSaleEditor,
+.campaignComposer,
+.financeDashboardV4,
+.sellerSettlementPanel {
+  min-width: 0 !important;
+  padding: 16px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: var(--bd-shadow-sm) !important;
+}
+.accountingKpis,
+.ledgerKpis,
+.reportKpis,
+.sellerFinanceStats,
+.ruleStats,
+.notificationStats {
+  display: grid !important;
+  grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  gap: 9px !important;
+}
+.accountingKpis > *,
+.ledgerKpis > *,
+.reportKpis > *,
+.sellerFinanceStats > *,
+.ruleStats > *,
+.notificationStats > * {
+  min-width: 0 !important;
+  padding: 13px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+  box-shadow: var(--bd-shadow-sm) !important;
+}
+.accountingKpis b,
+.ledgerKpis b,
+.reportKpis b,
+.sellerFinanceStats b { font-size: 18px !important; line-height: 1.4 !important; }
+.accountingKpis small,
+.ledgerKpis small,
+.reportKpis small,
+.sellerFinanceStats small { color: var(--bd-muted) !important; font-size: 12.5px !important; }
+.financeListRow,
+.journalLine,
+.ledgerStatement,
+.reportRow,
+.movementRow,
+.flashMeta,
+.promotionMeta {
+  min-height: 50px !important;
+  gap: 10px !important;
+  padding: 10px 12px !important;
+  border-bottom: 1px solid #edf0f3 !important;
+  font-size: 13px !important;
+}
+.financeListRow:last-child,
+.journalLine:last-child,
+.reportRow:last-child,
+.movementRow:last-child { border-bottom: 0 !important; }
+.bulkToolbar,
+.bulkFilters,
+.sellerToolbar,
+.settlementFilters,
+.promotionSelectors,
+.flashActions {
+  gap: 8px !important;
+  padding: 10px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+}
+.bulkToolbar input,
+.bulkToolbar select,
+.bulkFilters input,
+.bulkFilters select,
+.sellerToolbar input,
+.settlementFilters input,
+.settlementFilters select,
+.promotionSelectors input,
+.promotionSelectors select { min-height: 42px !important; font-size: 13px !important; }
+.inventoryTable,
+.campaignTable { overflow: auto !important; border: 1px solid var(--bd-line) !important; border-radius: 14px !important; background: #fff !important; }
+.inventoryTr,
+.warrantyTr,
+.reviewTr,
+.questionAdminList > *,
+.orderTr,
+.customerTr,
+.walletTr { min-height: 56px !important; font-size: 13px !important; }
+@media (min-width:760px) {
+  .accountingKpis,.ledgerKpis,.reportKpis,.sellerFinanceStats,.ruleStats,.notificationStats { grid-template-columns: repeat(4,minmax(0,1fr)) !important; }
+}
+@media (min-width:1100px) {
+  .accountingMainGrid,.reportColumns { grid-template-columns: minmax(0,1.5fr) minmax(300px,.7fr) !important; gap: 18px !important; }
+  .accountingThree { grid-template-columns: repeat(3,minmax(0,1fr)) !important; gap: 18px !important; }
+  .warehouseLayout,.settlementAdminGrid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 18px !important; }
+  .promotionCampaignGrid { grid-template-columns: repeat(3,minmax(0,1fr)) !important; }
+}

@@ -1,0 +1,168 @@
+/* Shell */
+.panelShell { min-height: 100vh; background: var(--bd-soft) !important; }
+.sidebar.finalSidebar {
+  width: min(88vw, 310px) !important;
+  padding: 14px 13.25px calc(13.25px + env(safe-area-inset-bottom)) !important;
+  gap: 10px !important;
+  background: var(--bd-sidebar) !important;
+  color: #e8eef7 !important;
+  border-left: 1px solid rgba(255,255,255,.06) !important;
+  box-shadow: -20px 0 55px rgba(9, 15, 24, .24) !important;
+}
+.adminLogo { min-height: 50px; padding: 2px 5px 8px !important; gap: 10px !important; }
+.adminLogo .brandMark {
+  width: 38px !important;
+  height: 38px !important;
+  padding: 8px 7px !important;
+  border-radius: 11px !important;
+  background: linear-gradient(145deg, #ff9e47, var(--bd-orange)) !important;
+  box-shadow: 0 8px 18px rgba(245,130,32,.18) !important;
+}
+.adminLogo b { font-size: 14px !important; font-weight: 800 !important; letter-spacing: -.15px !important; }
+.adminLogo small { margin-top: 1px !important; color: #91a2b7 !important; font-size: 14px !important; letter-spacing: 0 !important; }
+.sidebarClose {
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 10px !important;
+  background: rgba(255,255,255,.075) !important;
+}
+.workspacePill {
+  min-height: 38px !important;
+  padding: 8px 10px !important;
+  border-radius: 10px !important;
+  color: #c3cede !important;
+  background: rgba(255,255,255,.035) !important;
+  font-size: 14px !important;
+}
+.liveDot { width: 7px !important; height: 7px !important; box-shadow: 0 0 0 4px rgba(48,196,123,.12) !important; }
+.groupedSidebarNav,
+.sellerCompactNav { padding: 1px 0 8px !important; }
+.sidebarGroup { margin: 0 0 2px !important; }
+.sidebarGroup > button {
+  min-height: 38px !important;
+  padding: 8px 9px !important;
+  border-radius: 9px !important;
+  color: #93a3b6 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+.sidebarGroup > button:hover { color: #fff !important; background: rgba(255,255,255,.045) !important; }
+.sidebarGroup > button > span { gap: 8px !important; }
+.sidebarGroup.open > button { color: #d8e1ec !important; }
+.sidebarGroup > div { padding: 2px 0 5px !important; }
+.sidebar nav a {
+  min-height: 39px !important;
+  padding: 8px 10px 8px 9px !important;
+  border-radius: 9px !important;
+  color: #c2cddd !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  gap: 9px !important;
+}
+.sidebar nav a:hover { background: var(--bd-sidebar-hover) !important; color: #fff !important; }
+.sidebar nav a.active {
+  background: var(--bd-sidebar-active) !important;
+  color: #fff !important;
+  font-weight: 700 !important;
+  box-shadow: inset -3px 0 0 var(--bd-orange) !important;
+}
+.navIcon { width: 19px !important; font-size: 16px !important; color: #8292a7 !important; }
+.sidebar nav a.active .navIcon { color: #ffc17f !important; }
+.profile { min-height: 54px !important; padding: 10px 6px 2px !important; gap: 9px !important; }
+.profile .avatar { width: 34px !important; height: 34px !important; border-radius: 9px !important; }
+.profile b { font-size: 14px !important; }
+.profile small { margin-top: 1px !important; font-size: 14px !important; color: #8ea0b4 !important; }
+
+.adminMain { min-width: 0 !important; margin: 0 !important; }
+.topbar {
+  height: var(--bd-topbar-height) !important;
+  min-height: var(--bd-topbar-height) !important;
+  padding: 0 13.25px !important;
+  gap: 10px !important;
+  background: rgba(255,255,255,.98) !important;
+  border-bottom: 1px solid var(--bd-line) !important;
+  box-shadow: 0 1px 0 rgba(16,24,40,.015) !important;
+}
+.mobileMenuButton,
+.iconButton,
+.profileChip {
+  min-height: 40px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: var(--bd-text) !important;
+  box-shadow: none !important;
+}
+.mobileMenuButton,
+.iconButton { width: 40px !important; height: 40px !important; }
+.mobileMenuButton:hover,
+.iconButton:hover,
+.profileChip:hover { border-color: var(--bd-line-strong) !important; background: #f9fafb !important; }
+.topbarTitle { min-width: 0 !important; gap: 1px !important; }
+.topbarTitle .eyebrow { display: none !important; }
+.topbarTitle strong { font-size: 14px !important; font-weight: 800 !important; color: var(--bd-ink) !important; }
+.topbarActions { margin-right: auto !important; gap: 6px !important; min-width: 0 !important; }
+.topbarSearch {
+  display: none !important;
+  height: 40px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 10px !important;
+  background: #f8fafc !important;
+  color: var(--bd-muted) !important;
+}
+.topbarSearch:focus-within { border-color: #9cb9db !important; background: #fff !important; box-shadow: 0 0 0 3px rgba(57,117,187,.08) !important; }
+.topbarSearch input { font-size: 13.25px !important; }
+.notificationButton i {
+  top: -5px !important;
+  right: -5px !important;
+  min-width: 18px !important;
+  height: 18px !important;
+  padding-inline: 4px !important;
+  border: 2px solid #fff !important;
+  background: var(--bd-red) !important;
+  font-size: 14px !important;
+}
+.profileChip { width: 40px !important; height: 40px !important; padding: 0 !important; justify-content: center !important; }
+.profileChip .avatar { width: 30px !important; height: 30px !important; border-radius: 8px !important; background: linear-gradient(145deg, var(--bd-blue), #5f8fd0) !important; }
+.panelNotificationPopover {
+  top: calc(var(--bd-topbar-height) + 6px) !important;
+  right: 8px !important;
+  left: 8px !important;
+  max-height: calc(100vh - var(--bd-topbar-height) - 18px) !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--bd-shadow-md) !important;
+}
+.panelNotificationPopover header { padding: 14px !important; }
+.panelNotificationPopover header b { font-size: 14px !important; }
+.panelNotificationPopover header small { font-size: 14px !important; }
+.panelNotificationRows > button { min-height: 64px !important; padding: 10px 13.25px !important; }
+.panelNotificationRows b { font-size: 14px !important; }
+.panelNotificationRows small { font-size: 14px !important; line-height: 1.6 !important; }
+.panelNotificationRows em { font-size: 14px !important; }
+
+
+/* V14 shell polish */
+.sidebar.finalSidebar { width: min(90vw, 320px) !important; padding: 16px 12px calc(14px + env(safe-area-inset-bottom)) !important; }
+.adminLogo { min-height: 56px !important; }
+.adminLogo b { font-size: 15px !important; }
+.adminLogo small,.workspacePill,.sidebarGroup > button,.profile b,.profile small { font-size: 12.5px !important; }
+.workspacePill { min-height: 42px !important; }
+.sidebarGroup > button { min-height: 42px !important; }
+.sidebar nav a { min-height: 43px !important; padding: 9px 11px !important; font-size: 13px !important; }
+.profile { min-height: 60px !important; }
+.topbar { padding-inline: 14px !important; }
+.mobileMenuButton,.iconButton,.profileChip { min-height: 42px !important; border-radius: 10px !important; }
+.mobileMenuButton,.iconButton { width: 42px !important; height: 42px !important; }
+.topbarTitle strong { font-size: 14px !important; }
+.topbarSearch { height: 42px !important; }
+.topbarSearch input { font-size: 13.5px !important; }
+.panelNotificationPopover header b { font-size: 14px !important; }
+.panelNotificationPopover header small,.panelNotificationRows b,.panelNotificationRows small,.panelNotificationRows em { font-size: 12.5px !important; }
+@media (min-width:980px){
+  .sidebar.finalSidebar { width: var(--bd-sidebar-width) !important; padding-inline:14px !important; }
+  .adminMain { margin-right: var(--bd-sidebar-width) !important; }
+  .topbar { padding-inline: 26px !important; }
+  .topbarSearch { width:min(440px,35vw) !important; }
+  .profileChip b,.profileChip small { font-size:12.5px !important; }
+}

@@ -1,0 +1,5 @@
+"use client";
+import { useState } from "react";
+import { api } from "@/lib/api";
+import { Icon } from "./Icon";
+export function AddToCartButton({offerId,warrantyId,disabled=false}:{offerId:string;warrantyId?:string|null;disabled?:boolean}){const[state,setState]=useState<"idle"|"busy"|"done"|"error">("idle"),[message,setMessage]=useState("");async function add(){setState("busy");setMessage("");try{await api.addToCart(offerId,1,warrantyId);setState("done");window.dispatchEvent(new CustomEvent("bd-cart-changed"));window.setTimeout(()=>setState("idle"),1600)}catch(e){setState("error");setMessage(e instanceof Error?e.message:"افزودن به سبد انجام نشد.")}}return <div className="addToCartWrap"><button className="primary" type="button" onClick={add} disabled={disabled||state==="busy"} aria-busy={state==="busy"}>{state==="done"?<Icon name="check"/>:<Icon name="cart"/>}<span>{state==="busy"?"در حال افزودن…":state==="done"?"به سبد اضافه شد":"افزودن به سبد خرید"}</span></button>{state==="error"?<small className="formError">{message}</small>:null}</div>}

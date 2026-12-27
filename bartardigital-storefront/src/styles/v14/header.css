@@ -1,0 +1,156 @@
+/* Header */
+.btUtilityBar { display: none !important; }
+.btHeader {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 80 !important;
+  background: rgba(255,255,255,.98) !important;
+  border-bottom: 1px solid var(--bt-line) !important;
+  box-shadow: 0 1px 0 rgba(16,24,40,.02) !important;
+}
+.btHeaderMain {
+  min-height: 64px !important;
+  display: grid !important;
+  grid-template-columns: 40px minmax(0,1fr) auto !important;
+  grid-template-rows: auto auto !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding-block: 8px !important;
+}
+.btHeaderMain > .logo,
+.btHeaderMain .btLogo,
+.btHeaderMain > a:has(img) {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  justify-self: start !important;
+}
+.btHeaderMain .logo img,
+.btHeaderMain .btLogo img,
+.btLogoCompact { max-width: 136px !important; max-height: 40px !important; }
+.btMobileMenu { display: block !important; grid-column: 1 !important; grid-row: 1 !important; }
+.btMobileMenu > summary {
+  width: 40px !important;
+  height: 40px !important;
+  display: grid !important;
+  place-items: center !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: var(--bt-body) !important;
+  list-style: none !important;
+}
+.btMobileMenu > summary::-webkit-details-marker { display: none !important; }
+.btMobileMenu[open]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 98;
+  background: rgba(15,23,32,.44);
+  backdrop-filter: blur(1px);
+}
+.btMobileDrawer {
+  position: fixed !important;
+  z-index: 99 !important;
+  inset: 0 0 0 auto !important;
+  width: min(88vw, 360px) !important;
+  padding: 16px 14px calc(18px + env(safe-area-inset-bottom)) !important;
+  background: #fff !important;
+  border-left: 1px solid var(--bt-line) !important;
+  box-shadow: -18px 0 50px rgba(15,23,32,.18) !important;
+}
+.btMobileDrawerTop {
+  min-height: 52px !important;
+  padding-bottom: 13px !important;
+  border-bottom: 1px solid var(--bt-line) !important;
+}
+.btMobileDrawerTop > span { color: var(--bt-muted) !important; font-size: 12.75px !important; font-weight: 700 !important; }
+.btMobileDrawer nav { gap: 0 !important; margin-top: 8px !important; }
+.btMobileDrawer nav a {
+  min-height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 9px 7px !important;
+  border-bottom: 1px solid #f0f2f4 !important;
+  color: var(--bt-body) !important;
+  font-size: 13.5px !important;
+  font-weight: 550 !important;
+}
+.btMobileDrawer nav a.strong { color: var(--bt-blue-strong) !important; font-weight: 800 !important; }
+
+.btHeaderMain > .predictiveSearch,
+.btHeaderMain .predictiveSearch,
+.btHeaderMain > .search,
+.btHeaderMain .search {
+  grid-column: 1 / -1 !important;
+  grid-row: 2 !important;
+  width: 100% !important;
+}
+.predictiveSearch,
+.search {
+  height: 44px !important;
+  border: 1px solid #d9dfe6 !important;
+  border-radius: 10px !important;
+  background: #f6f7f9 !important;
+  box-shadow: none !important;
+}
+.predictiveSearch:focus-within,
+.search:focus-within {
+  border-color: #98b7da !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 3px rgba(62,120,186,.08) !important;
+}
+.predictiveSearch input,
+.search input { font-size: 13.5px !important; color: var(--bt-text) !important; }
+.btHeaderActions {
+  grid-column: 3 !important;
+  grid-row: 1 !important;
+  gap: 5px !important;
+}
+.btCartButton,
+.customerAccountButton,
+.customerNotificationBell button {
+  position: relative !important;
+  min-width: 40px !important;
+  width: 40px !important;
+  height: 40px !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: var(--bt-body) !important;
+  box-shadow: none !important;
+}
+.btCartButton:hover,
+.customerAccountButton:hover,
+.customerNotificationBell button:hover { border-color: #b9c4d0 !important; background: #fafbfc !important; }
+.btCartButton > span,
+.customerAccountButton > span { display: none !important; }
+.btCartButton em { top: -6px !important; left: -5px !important; }
+.btNav { display: none !important; }
+
+
+/* V14 header refinement */
+.btHeader { backdrop-filter: saturate(1.2) blur(10px) !important; }
+.btHeaderMain { min-height: 68px !important; gap: 10px !important; padding-block: 9px !important; }
+.btMobileMenuTrigger,.btCartButton,.customerAccountButton,.customerNotificationBell button { width: 42px !important; min-width:42px !important; height:42px !important; border-radius:11px !important; }
+.predictiveSearch,.search { height:46px !important; border-color:#d6dde5 !important; border-radius:11px !important; }
+.predictiveSearch input,.search input { font-size:13.5px !important; }
+.btMobileDrawer { width:min(90vw,380px) !important; padding:18px 16px calc(20px + env(safe-area-inset-bottom)) !important; }
+.btMobileDrawer nav a { min-height:46px !important; padding:10px 8px !important; font-size:13.5px !important; }
+@media (min-width:980px){
+  .btHeader { position:sticky !important; top:0 !important; }
+  .btUtilityBar { position:relative !important; z-index:1 !important; }
+  .btUtilityInner { min-height:34px !important; font-size:12.5px !important; }
+  .btHeaderMain { min-height:82px !important; grid-template-columns:200px minmax(360px,1fr) auto !important; gap:24px !important; padding-block:14px !important; }
+  .btHeaderMain .logo img,.btHeaderMain .btLogo img,.btLogoCompact { max-width:160px !important; max-height:46px !important; }
+  .predictiveSearch,.search { height:48px !important; border-radius:12px !important; }
+  .btCartButton,.customerAccountButton { min-height:44px !important; padding-inline:11px !important; gap:8px !important; border-radius:11px !important; }
+  .btCartButton > span small,.customerAccountButton > span small { font-size:12.5px !important; line-height:1.4 !important; }
+  .btCartButton > span b,.customerAccountButton > span b { font-size:13px !important; line-height:1.45 !important; }
+  .btNavInner { min-height:48px !important; gap:18px !important; }
+  .btNavLinks { gap:18px !important; }
+  .btNav a,.categoryMegaMenu summary { font-size:13px !important; }
+}

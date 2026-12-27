@@ -1,0 +1,98 @@
+/* V14 settings, SEO, AI, health and configuration modules */
+.aiSettingsLayout,
+.seoAnalysisLayout,
+.pricingLayout,
+.healthGrid,
+.versionGrid,
+.backupSettings,
+.themeStudio,
+.roleIdentity,
+.permissionGroups {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 14px !important;
+}
+.aiSetupGuide,
+.aiSummary,
+.aiTestOutput,
+.aiReview,
+.seoPrimaryFields,
+.seoRecommendations,
+.seoCheckGroup,
+.seoSocialGrid,
+.advancedSeoGrid,
+.pricingGlobal,
+.pricingRuleCard,
+.healthGrid > *,
+.versionCard,
+.backupRow,
+.themeLivePreview,
+.themeControlPage,
+.roleIdentity,
+.permissionGroups > *,
+.riskMatrix,
+.trialPanel {
+  min-width: 0 !important;
+  padding: 16px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: var(--bd-shadow-sm) !important;
+}
+.aiModelChoices,
+.channelChecks,
+.checkList,
+.versionChecks,
+.tokenGrid,
+.zoneRuleGrid,
+.weekdayPicker { display: grid !important; gap: 8px !important; }
+.aiModelChoices label,
+.channelChecks label,
+.checkRow,
+.versionChecks > *,
+.tokenPanel,
+.zoneRuleGrid > * {
+  min-height: 48px !important;
+  padding: 10px 12px !important;
+  border: 1px solid var(--bd-line) !important;
+  border-radius: 11px !important;
+  background: #fafbfc !important;
+  font-size: 13px !important;
+}
+.seoHeader { gap: 12px !important; margin-bottom: 14px !important; }
+.seoMetrics { display: grid !important; grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 9px !important; }
+.seoMetrics > * { min-height: 82px !important; padding: 13px !important; border: 1px solid var(--bd-line) !important; border-radius: 12px !important; background: #fff !important; }
+.seoScoreDial { width: 88px !important; height: 88px !important; }
+.seoRecommendations li,
+.seoCheckGroup li { min-height: 42px !important; padding: 9px 10px !important; border-bottom: 1px solid #edf0f3 !important; font-size: 13px !important; }
+.seoRecommendations li:last-child,
+.seoCheckGroup li:last-child { border-bottom: 0 !important; }
+.backupRow,
+.versionCard { gap: 10px !important; }
+.backupRow button,
+.versionCard button { min-height: 38px !important; }
+.colorInput { min-height: 44px !important; }
+.codeGrid,
+.tokenGrid { grid-template-columns: 1fr !important; }
+@media (min-width:760px) {
+  .seoMetrics { grid-template-columns: repeat(4,minmax(0,1fr)) !important; }
+  .advancedSeoGrid,.seoSocialGrid,.codeGrid,.tokenGrid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+}
+@media (min-width:1100px) {
+  .aiSettingsLayout,.seoAnalysisLayout,.pricingLayout { grid-template-columns: minmax(0,1.35fr) minmax(300px,.65fr) !important; gap: 18px !important; }
+  .healthGrid,.versionGrid { grid-template-columns: repeat(3,minmax(0,1fr)) !important; gap: 14px !important; }
+}
+
+.warrantyFilters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  padding: 16px;
+}
+.warrantyFilters label { display: grid; gap: 6px; }
+.warrantyFilters input { min-width: min(220px, 60vw); }
+.warrantyFilters > span { padding-block-end: 10px; color: #4a5e73; }
+.warrantyFields { display: grid; gap: 14px; border: 0; margin: 0; padding: 0; min-width: 0; }
+.warrantyFields > .primary { justify-self: start; }
+.warrantyWorkspace h2 { scroll-margin-block-start: 100px; }

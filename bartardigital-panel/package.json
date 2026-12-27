@@ -1,0 +1,57 @@
+{
+  "name": "@bartardigital/panel",
+  "version": "2.1.0-enterprise",
+  "private": true,
+  "packageManager": "pnpm@10.15.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "predev": "node ../tools/source-integrity.mjs panel",
+    "dev": "next dev --webpack -p 3001",
+    "prebuild": "node ../tools/source-integrity.mjs panel",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "quality": "npm run lint && npm run typecheck && npm run build",
+    "build:production:all": "node scripts/build-production.mjs",
+    "build:mobile:main": "node scripts/mobile.mjs main",
+    "build:mobile:seller": "node scripts/mobile.mjs seller",
+    "cap:sync:main": "node scripts/capacitor.mjs main sync",
+    "cap:sync:seller": "node scripts/capacitor.mjs seller sync",
+    "cap:android:main": "node scripts/capacitor.mjs main open android",
+    "cap:android:seller": "node scripts/capacitor.mjs seller open android",
+    "cap:ios:main": "node scripts/capacitor.mjs main open ios",
+    "cap:ios:seller": "node scripts/capacitor.mjs seller open ios",
+    "dev:main": "next dev --webpack -p 3001",
+    "dev:seller": "next dev --webpack -p 3002"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.4.2",
+    "next": "16.2.12",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "@tiptap/react": "3.29.2",
+    "@tiptap/pm": "3.29.2",
+    "@tiptap/starter-kit": "3.29.2",
+    "@tiptap/extension-image": "3.29.2",
+    "@tiptap/extension-text-align": "3.29.2",
+    "@tiptap/extension-highlight": "3.29.2",
+    "@tiptap/extension-placeholder": "3.29.2",
+    "@tiptap/extension-youtube": "3.29.2",
+    "@tiptap/extension-table": "3.29.2",
+    "firebase": "12.8.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "8.4.2",
+    "@capacitor/cli": "8.4.2",
+    "@capacitor/ios": "8.4.2",
+    "@types/node": "24.10.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "eslint": "9.39.1",
+    "eslint-config-next": "16.2.12",
+    "typescript": "5.9.3"
+  }
+}

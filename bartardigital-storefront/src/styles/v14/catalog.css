@@ -1,0 +1,108 @@
+/* Catalog */
+.proCatalogPage,
+.catalogPage { padding-top: 13px !important; padding-bottom: 84px !important; background: transparent !important; }
+.proBreadcrumb {
+  display: flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  margin: 0 0 9px !important;
+  overflow: hidden !important;
+  color: var(--bt-muted) !important;
+  font-size: 12.75px !important;
+  white-space: nowrap !important;
+}
+.proBreadcrumb em { overflow: hidden !important; text-overflow: ellipsis !important; font-style: normal !important; }
+.catalogHero {
+  display: grid !important;
+  grid-template-columns: 54px minmax(0,1fr) !important;
+  align-items: center !important;
+  gap: 11px !important;
+  margin: 0 !important;
+  padding: 13px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 13px !important;
+  background: #fff !important;
+  box-shadow: var(--bt-shadow-sm) !important;
+}
+.catalogHero > div:first-child { width: 52px !important; height: 52px !important; border-radius: 10px !important; overflow: hidden !important; background: #f6f7f9 !important; }
+.catalogHero > div:first-child img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
+.catalogHero section small { display: none !important; }
+.catalogHero section h1 { margin: 0 !important; color: var(--bt-text) !important; font-size: 16px !important; line-height: 1.5 !important; }
+.catalogHero section p { display: none !important; }
+.catalogHero > b { display: none !important; }
+.proCatalogLayout { display: block !important; margin-top: 10px !important; }
+.catalogFilterDesktop { display: none !important; }
+.catalogResults { min-width: 0 !important; }
+.catalogSort {
+  min-height: 46px !important;
+  display: flex !important;
+  align-items: center !important;
+  margin: 0 -13px !important;
+  padding: 0 13px !important;
+  overflow-x: auto !important;
+  border: 0 !important;
+  border-top: 1px solid var(--bt-line) !important;
+  border-bottom: 1px solid var(--bt-line) !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  scrollbar-width: none !important;
+}
+.catalogSort::-webkit-scrollbar { display: none !important; }
+.catalogSort > div { min-width: max-content !important; display: flex !important; align-items: center !important; gap: 11px !important; }
+.catalogSort b { font-size: 12.75px !important; }
+.catalogSort a { font-size: 12.75px !important; color: var(--bt-muted) !important; }
+.catalogSort a.active { color: var(--bt-blue-strong) !important; font-weight: 800 !important; }
+.catalogSort > span { display: none !important; }
+.catalogMobileFilterButton {
+  position: sticky !important;
+  bottom: calc(70px + env(safe-area-inset-bottom)) !important;
+  z-index: 35 !important;
+  min-height: 42px !important;
+  margin: 8px 0 !important;
+  padding: 0 14px !important;
+  border: 1px solid var(--bt-line) !important;
+  border-radius: 11px !important;
+  background: #fff !important;
+  color: var(--bt-text) !important;
+  box-shadow: 0 8px 24px rgba(16,24,40,.09) !important;
+  font-size: 12.75px !important;
+  font-weight: 700 !important;
+}
+.catalogFilterMobileShell .finalCatalogFilters {
+  border-radius: 18px 18px 0 0 !important;
+  border: 0 !important;
+  background: #fff !important;
+}
+.filterTitle { min-height: 54px !important; padding: 10px 13px !important; border-bottom: 1px solid var(--bt-line) !important; }
+.filterTitle h3 { font-size: 14px !important; }
+.finalCatalogFilters details { border-bottom-color: #edf0f3 !important; }
+.finalCatalogFilters summary { min-height: 46px !important; font-size: 12.75px !important; }
+.filterOptions label { min-height: 38px !important; font-size: 12.75px !important; }
+.filterSearch span { font-size: 12.75px !important; }
+.filterSearch input,
+.brandFilterSearch input,
+.priceRangeFields input { font-size: 12.75px !important; }
+.pagination { gap: 5px !important; margin-top: 18px !important; }
+.pagination a { min-width: 36px !important; height: 36px !important; border-radius: 9px !important; font-size: 12.75px !important; }
+.pagination a.active { background: var(--bt-blue) !important; color: #fff !important; }
+
+
+/* V14 catalog refinement */
+.proBreadcrumb { margin-bottom:12px !important; font-size:12.5px !important; }
+.catalogHero { grid-template-columns:64px minmax(0,1fr) !important; gap:14px !important; padding:14px !important; border-radius:14px !important; }
+.catalogHero > div:first-child { width:62px !important; height:62px !important; border-radius:12px !important; }
+.catalogHero section h1 { font-size:18px !important; }
+.catalogSort { min-height:50px !important; }
+.catalogSort b,.catalogSort a { font-size:13px !important; }
+.catalogMobileFilterButton { min-height:44px !important; font-size:13px !important; }
+.finalCatalogFilters summary,.filterOptions label,.filterSearch span,.filterSearch input,.brandFilterSearch input,.priceRangeFields input { font-size:13px !important; }
+.filterOptions label { min-height:42px !important; }
+.pagination a { min-width:38px !important; height:38px !important; font-size:13px !important; }
+@media (min-width:980px){
+  .catalogHero { padding:18px !important; }
+  .catalogHero section h1 { font-size:22px !important; }
+  .catalogHero section p { display:block !important; margin:4px 0 0 !important; color:var(--bt-muted) !important; font-size:13px !important; }
+  .proCatalogLayout { gap:18px !important; }
+  .catalogFilterDesktop { border-radius:14px !important; }
+  .catalogSort { border-radius:12px !important; padding-inline:14px !important; }
+}
